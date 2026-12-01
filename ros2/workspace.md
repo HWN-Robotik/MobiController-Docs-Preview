@@ -16,21 +16,20 @@ mkdir -p ~/ros2_ws/src
 cd ~/ros2_ws
 ```
 
-## Abhängigkeiten vorbereiten
+## Erstes Package erstellen
 
-`rosdep` einmalig initialisieren, falls noch nicht geschehen:
+Erstelle ein eigenes Package nach dem Tutorial [Erstes ROS2-Package erstellen]({{ '/tutorials/erstes_ros2_package.html' | relative_url }}). Das Package wird im Verzeichnis `~/ros2_ws/src` angelegt.
+
+## Abhängigkeiten installieren
+
+`rosdep` bei der ersten Verwendung initialisieren, falls noch nicht geschehen:
 
 ```bash
 sudo rosdep init
-```
-
-Falls `rosdep` bereits initialisiert ist, diesen Befehl überspringen.
-
-```bash
 rosdep update
 ```
 
-Projektpakete werden später im Ordner `~/ros2_ws/src` abgelegt. Sobald Pakete vorhanden sind, ihre Abhängigkeiten installieren:
+Falls `rosdep` bereits initialisiert ist, nur `rosdep update` ausführen.
 
 ```bash
 cd ~/ros2_ws
@@ -52,7 +51,7 @@ source ~/ros2_ws/install/setup.bash
 colcon list
 ```
 
-`colcon list` zeigt die erkannten Pakete. Solange `src` leer ist, werden keine Projektpakete angezeigt.
+`colcon list` zeigt die erkannten Pakete. Das im Tutorial erstellte Package sollte aufgeführt sein.
 
 **Hinweis** Das Einrichten des Workspaces ersetzt nicht das Klonen der Mobi-Projektpakete. Deren konkrete Repository-Adressen und Abhängigkeiten werden separat dokumentiert.
 

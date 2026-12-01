@@ -25,6 +25,12 @@ In VSCode unter **Erweiterungen** installieren:
 - **C/C++** für C++-Entwicklung
 - **Remote - SSH** für die Arbeit auf `mobi-sigma`
 
+## Lokalen Workspace öffnen
+
+1. VSCode starten.
+2. **Datei → Ordner öffnen** auswählen.
+3. Den Ordner `~/ros2_ws` öffnen.
+
 ## Verbindung zu Mobi-Sigma
 
 Voraussetzung ist die eingerichtete [SSH-Verbindung]({{ '/setup/ssh_einrichten.html' | relative_url }}).
