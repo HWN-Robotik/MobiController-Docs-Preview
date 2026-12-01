@@ -1,0 +1,34 @@
+title: MobiController Docs
+description: Die Dokumentation für den Mobi
+theme: just-the-docs
+
+url: "https://hwn-robotik.github.io"
+baseurl: "/MobiController-Docs-Preview"
+
+# aux_links:
+#   Template Repository: https://github.com/just-the-docs/just-the-docs-template
+
+color_scheme: dark
+
+markdown: kramdown
+math: mathjax
+
+# Back to top link
+back_to_top: true
+back_to_top_text: "Zurück zum Anfang"
+
+callouts:
+  highlight:
+    color: yellow
+  
+  source:
+    title: Quelle
+    color: grey-dk
+
+  note:
+    title: Hinweis
+    color: blue
+
+  warning:
+    title: Achtung
+    color: red
