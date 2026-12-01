@@ -7,9 +7,13 @@ nav_order: 6
 
 # ROS2-Kommunikation prüfen
 
-### micro-ROS Agent
+## micro-ROS Agent auf mobi-sigma prüfen
 
-Der Agent startet auf `mobi-sigma` automatisch. In der SSH-Sitzung prüfen. Der Prozessname muss zum installierten Agenten passen.
+Der Agent startet auf `mobi-sigma` automatisch. Von `roblab01` aus verbinden und den Prozess auf dem Mobi prüfen. Der Prozessname muss zum installierten Agenten passen.
+
+```bash
+ssh mobi-sigma
+```
 
 ```bash
 pgrep -af micro_ros_agent
@@ -21,9 +25,11 @@ pgrep -af micro_ros_agent
 ros2 run micro_ros_agent micro_ros_agent serial --dev /dev/stm32usb
 ```
 
-Das Terminal geöffnet lassen. **Noch zu prüfen** Name des automatischen Dienstes und dessen Neustartbefehl. Den Agenten nicht parallel doppelt starten. Die ältere Agent-Anleitung beschreibt einen manuellen Start; für `mobi-sigma` gilt der automatische Start. Ein RESET ist nicht pauschal erforderlich.
+Das Terminal bei manuellem Start geöffnet lassen. Den Agenten nicht parallel doppelt starten. **Noch zu prüfen** Name des automatischen Dienstes und dessen Neustartbefehl. Ein RESET ist nicht pauschal erforderlich.
 
-### Topics und Nachrichtenaustausch
+Für den folgenden Test in einem separaten Terminal auf `roblab01` arbeiten.
+
+## Topics und Nachrichtenaustausch
 
 Auf `roblab01` in einem neuen Terminal prüfen.
 
@@ -34,7 +40,7 @@ ros2 topic list
 
 **Erwartet** Unter anderem `/cmd_vel`, `/imu` und `/battery_state`, sofern die entsprechenden Mobi-Nodes laufen.
 
-Für einen gezielten Kommunikationstest auf `mobi-sigma` starten.
+Für den Kommunikationstest auf `mobi-sigma` in einer SSH-Sitzung starten (bei Bedarf erneut mit `ssh mobi-sigma` verbinden).
 
 ```bash
 ros2 run demo_nodes_cpp talker
@@ -46,7 +52,7 @@ Auf `roblab01` in einem zweiten Terminal starten.
 ros2 run demo_nodes_cpp listener
 ```
 
-**Erwartet** Der Listener empfängt Nachrichten. Beide Programme mit `Ctrl+C` beenden.
+**Erwartet** Auf `roblab01` erscheinen fortlaufend empfangene Nachrichten, beispielsweise `I heard: [Hello World: 1]`. Beide Programme mit `Ctrl+C` beenden.
 
 ## Nächster Schritt
 

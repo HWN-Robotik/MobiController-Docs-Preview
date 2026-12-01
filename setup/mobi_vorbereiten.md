@@ -30,7 +30,7 @@ ping -c 3 10.94.160.56
 
 ### Update-Prüfung bei der Anmeldung
 
-Auf dem Mobi sollen zeitaufwendige Update-Hinweise beim SSH-Login entfallen. Vorhandene MOTD-Skripte prüfen.
+Auf dem Mobi sollen zeitaufwendige Update-Hinweise beim SSH-Login entfallen. Vorhandene MOTD-Skripte prüfen. Dies betrifft nur Anmeldehinweise, nicht die reguläre Systemaktualisierung.
 
 ```bash
 ls -l /etc/update-motd.d/90-updates-available /etc/update-motd.d/91-release-upgrade
@@ -44,7 +44,7 @@ for script in /etc/update-motd.d/90-updates-available /etc/update-motd.d/91-rele
 done
 ```
 
-**Erwartet** Diese Hinweise werden bei der nächsten Anmeldung nicht mehr ausgeführt. Reguläre Paketupdates bleiben möglich.
+**Erwartet** Die deaktivierten Skripte werden bei der nächsten Anmeldung nicht mehr ausgeführt. Andere Update-Prüfungen können weiterhin stattfinden. Reguläre Paketupdates bleiben möglich.
 
 ## Nächster Schritt
 

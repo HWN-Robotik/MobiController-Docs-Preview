@@ -9,13 +9,15 @@ nav_order: 5
 
 Die folgenden Einstellungen sind für `roblab01` und `mobi-sigma` im Laborprotokoll vom 19.11.2026 dokumentiert.
 
-### Auf roblab01
+## Auf roblab01 konfigurieren
+
+Auf dem Entwicklungs-PC öffnen.
 
 ```bash
 nano ~/.bashrc
 ```
 
-Folgenden Block eintragen beziehungsweise vorhandene ROS2-Einträge entsprechend anpassen.
+ROS2-Einstellungen eintragen oder vorhandene Einträge anpassen.
 
 ```bash
 source /opt/ros/jazzy/setup.bash
@@ -25,7 +27,18 @@ export ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST
 export ROS_STATIC_PEERS="10.94.160.56"
 ```
 
-### Auf mobi-sigma
+Mit `Ctrl+O`, `Enter` speichern und mit `Ctrl+X` schließen. Auf `roblab01` aktivieren und prüfen.
+
+```bash
+source ~/.bashrc
+printenv | grep -E '^(ROS_DOMAIN_ID|RMW_IMPLEMENTATION|ROS_AUTOMATIC_DISCOVERY_RANGE|ROS_STATIC_PEERS)='
+```
+
+**Erwartet** `ROS_STATIC_PEERS=10.94.160.56`, Domain `0`, `LOCALHOST` und `rmw_fastrtps_cpp`.
+
+## Auf mobi-sigma konfigurieren
+
+Von `roblab01` per SSH verbinden und dort die Konfiguration öffnen.
 
 ```bash
 ssh mobi-sigma
@@ -41,18 +54,22 @@ export ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST
 export ROS_STATIC_PEERS="10.94.160.105"
 ```
 
-In `nano` mit `Ctrl+O`, `Enter` speichern und mit `Ctrl+X` schließen. **Auf beiden Geräten** aktivieren und prüfen.
+Mit `Ctrl+O`, `Enter` speichern und mit `Ctrl+X` schließen. Auf `mobi-sigma` aktivieren und prüfen.
 
 ```bash
 source ~/.bashrc
 printenv | grep -E '^(ROS_DOMAIN_ID|RMW_IMPLEMENTATION|ROS_AUTOMATIC_DISCOVERY_RANGE|ROS_STATIC_PEERS)='
 ```
 
-Nach der Prüfung auf `mobi-sigma` mit `exit` zur Shell von `roblab01` zurückkehren. Die Befehle auf beiden Geräten jeweils in der passenden Sitzung ausführen.
+**Erwartet** `ROS_STATIC_PEERS=10.94.160.105`, Domain `0`, `LOCALHOST` und `rmw_fastrtps_cpp`.
 
-**Erwartet** Domain `0`, `rmw_fastrtps_cpp`, `LOCALHOST` und jeweils die IP-Adresse des anderen Geräts. Einstellungen in `.bashrc` gelten nicht automatisch für systemd-Dienste.
+Anschließend zur Shell von `roblab01` zurückkehren.
 
-Details unter [Static Peers für Mobi-Sigma]({{ '/ros2/static_peers_mobi_sigma.html' | relative_url }}).
+```bash
+exit
+```
+
+Einstellungen in `.bashrc` gelten nicht automatisch für systemd-Dienste. Details unter [Static Peers für Mobi-Sigma]({{ '/ros2/static_peers_mobi_sigma.html' | relative_url }}).
 
 ## Nächster Schritt
 
