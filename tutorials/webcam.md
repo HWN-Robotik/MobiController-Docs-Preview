@@ -2,7 +2,7 @@
 layout: default
 title: USB-Webcam
 parent: Tutorials & Übungen
-nav_order: 6
+nav_order: 9
 has_children: false
 ---
 

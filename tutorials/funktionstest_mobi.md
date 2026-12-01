@@ -2,9 +2,8 @@
 layout: default
 title: Funktionstest am realen Mobi
 parent: Tutorials & Übungen
-nav_order: 7
+nav_order: 4
 ---
-
 # Funktionstest am realen Mobi
 
 Prüfe die wichtigsten ROS2-Funktionen von `mobi-sigma` ohne Fahrbewegung. Die Befehle gelten für den Entwicklungs-PC `roblab01` und den Roboter `mobi-sigma`.

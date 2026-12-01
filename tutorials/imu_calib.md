@@ -2,7 +2,7 @@
 layout: default
 title: IMU kalibrieren
 parent: Tutorials & Übungen
-nav_order: 3
+nav_order: 6
 has_children: false
 ---
 
