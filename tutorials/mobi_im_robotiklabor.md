@@ -1,11 +1,13 @@
 ---
 layout: default
-title: T10 – Mobi im virtuellen Robotiklabor
+title: T12 – Mobi im virtuellen Robotiklabor
 parent: Tutorials
-nav_order: 10
+nav_order: 12
 ---
 
-# T10 – Mobi im virtuellen Robotiklabor
+# T12 – Mobi im virtuellen Robotiklabor
+
+**Themenbereich:** Simulation, Kartierung und SLAM
 
 Entwickle eine gemeinsame Startkonfiguration für das virtuelle Robotiklabor und den virtuellen Mobi. Die beiden Simulationspackages bleiben unabhängig. Die Integration ist deine Aufgabe.
 
@@ -124,7 +126,6 @@ Vergleiche sie mit `maps/robotiklabor.yaml` und der zugehörigen Referenzkarte a
 
 **Prüfstatus** Die gemeinsame Simulation wurde noch nicht praktisch getestet. Dokumentiere Abweichungen von den erwarteten Ergebnissen.
 
-
 ## Nächster Schritt
 
-[T11 – SLAM mit virtuellem Mobi]({{ '/tutorials/slam/virtuell.html' | relative_url }})
+[T13 – SLAM mit virtuellem Mobi]({{ '/tutorials/slam/virtuell.html' | relative_url }})

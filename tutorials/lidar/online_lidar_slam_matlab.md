@@ -1,11 +1,13 @@
 ---
 layout: default
-title: T15 – Online-LiDAR-SLAM mit MATLAB
+title: T17 – Online-LiDAR-SLAM mit MATLAB
 parent: Tutorials
-nav_order: 15
+nav_order: 17
 ---
 
-# T15 – Online-LiDAR-SLAM mit MATLAB
+# T17 – Online-LiDAR-SLAM mit MATLAB
+
+**Themenbereich:** Simulation, Kartierung und SLAM
 {: .no_toc }
 
 ## Inhalt
@@ -22,6 +24,8 @@ Um mittels Matlab einen online LiDAR Slam zu implementieren werden zwei ROS Node
 
 ## Voraussetzungen
 
+[MATLAB einrichten]({{ '/ros2/matlab.html' | relative_url }}) und [T20 – MATLAB und ROS2]({{ '/tutorials/matlab_ros2.html' | relative_url }}).
+
 - `Matlab` Installation mit `ROS Toolbox` und `Navigation Toolbox`
 - Ein `Mobi` mit `ROS2` Installation und `LiDAR`.
 
@@ -29,7 +33,7 @@ Um mittels Matlab einen online LiDAR Slam zu implementieren werden zwei ROS Node
 
 Die LiDAR Node muss auf dem Mobi oder einem anderen Computer mit angeschlossenen LiDAR gestartet werden.
 
-Den LiDAR gemäß [T7 – LiDAR einrichten]({{ '/tutorials/lidar/lidar_package.html' | relative_url }}) starten. Kein zweiter Treiber für dasselbe Gerät.
+Den LiDAR gemäß [T8 – LiDAR einrichten]({{ '/tutorials/lidar/lidar_package.html' | relative_url }}) starten. Kein zweiter Treiber für dasselbe Gerät.
 
 `ros2 topic echo /scan --once --qos-reliability best_effort` zur Prüfung verwenden.
 
@@ -45,4 +49,4 @@ Nun erscheinen zwei Fenster. Die `Figure 1` zeigt den online Slam. Die `Waitbar`
 
 ## Nächster Schritt
 
-[Tutorials]({{ '/tutorials/tutorials.html' | relative_url }})
+[T18 – Autonome Navigation mit Nav2]({{ '/tutorials/nav2.html' | relative_url }})

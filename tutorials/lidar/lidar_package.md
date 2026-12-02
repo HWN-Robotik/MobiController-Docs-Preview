@@ -1,11 +1,13 @@
 ---
 layout: default
-title: T7 – LiDAR einrichten
+title: T8 – LiDAR einrichten
 parent: Tutorials
-nav_order: 7
+nav_order: 8
 ---
 
-# T7 – LiDAR einrichten
+# T8 – LiDAR einrichten
+
+**Themenbereich:** Sensorik
 {: .no_toc }
 
 ## Inhalt
@@ -97,4 +99,4 @@ ros2 run sllidar_ros2 sllidar_node --ros-args \
 
 ## Nächster Schritt
 
-[T8 – USB-Webcam einrichten]({{ '/tutorials/webcam.html' | relative_url }})
+[T9 – USB-Webcam einrichten]({{ '/tutorials/webcam.html' | relative_url }})

@@ -1,11 +1,13 @@
 ---
 layout: default
-title: T6 – IMU kalibrieren
+title: T7 – IMU kalibrieren
 parent: Tutorials
-nav_order: 6
+nav_order: 7
 ---
 
-# T6 – IMU kalibrieren
+# T7 – IMU kalibrieren
+
+**Themenbereich:** Sensorik
 {: .no_toc }
 
 ## Inhalt
@@ -35,4 +37,4 @@ Dies ermöglicht es, die Daten lokal abzuspeichern, damit die IMU nicht nach jed
 
 ## Nächster Schritt
 
-[T7 – LiDAR einrichten]({{ '/tutorials/lidar/lidar_package.html' | relative_url }})
+[T8 – LiDAR einrichten]({{ '/tutorials/lidar/lidar_package.html' | relative_url }})

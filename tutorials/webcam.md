@@ -1,11 +1,13 @@
 ---
 layout: default
-title: T8 – USB-Webcam einrichten
+title: T9 – USB-Webcam einrichten
 parent: Tutorials
-nav_order: 8
+nav_order: 9
 ---
 
-# T8 – USB-Webcam einrichten
+# T9 – USB-Webcam einrichten
+
+**Themenbereich:** Sensorik
 {: .no_toc }
 
 ## Inhalt
@@ -44,4 +46,4 @@ ros2 run v4l2_camera v4l2_camera_node
 
 ## Nächster Schritt
 
-[T9 – Steuerung mit Gamepad]({{ '/tutorials/gamepad/gamepad.html' | relative_url }})
+[T10 – Kinematik und Radodometrie]({{ '/tutorials/radodometrie.html' | relative_url }})

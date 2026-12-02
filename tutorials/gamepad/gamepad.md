@@ -1,11 +1,13 @@
 ---
 layout: default
-title: T9 – Steuerung mit Gamepad
+title: T6 – Steuerung mit Gamepad
 parent: Tutorials
-nav_order: 9
+nav_order: 6
 ---
 
-# T9 – Steuerung mit Gamepad
+# T6 – Steuerung mit Gamepad
+
+**Themenbereich:** Inbetriebnahme und manuelle Steuerung
 
 Ziel ist die Steuerung über ein Gamepad. Prüfe zunächst die Eingaben und Geschwindigkeitsbefehle ohne Fahrbewegung. Die Einheitenumrechnung für den realen Mobi muss vor einem Fahrtest geprüft sein. Die folgenden älteren Treiberanweisungen sind unter Ubuntu 24.04 noch nicht verifiziert.
 
@@ -355,4 +357,4 @@ Es empfiehlt sich die `teleop_twist_joy` gemeinsam mit der `joy_node` mit einem 
 
 ## Nächster Schritt
 
-[T10 – Mobi im virtuellen Robotiklabor]({{ '/tutorials/mobi_im_robotiklabor.html' | relative_url }})
+[T7 – IMU kalibrieren]({{ '/tutorials/imu_calib.html' | relative_url }})

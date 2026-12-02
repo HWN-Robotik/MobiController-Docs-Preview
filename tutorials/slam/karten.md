@@ -1,11 +1,13 @@
 ---
 layout: default
-title: T12 – Karten speichern und laden
+title: T14 – Karten speichern und laden
 parent: Tutorials
-nav_order: 12
+nav_order: 14
 ---
 
-# T12 – Karten speichern und laden
+# T14 – Karten speichern und laden
+
+**Themenbereich:** Simulation, Kartierung und SLAM
 
 ## ROS2-Kommunikation isolieren
 
@@ -53,7 +55,6 @@ In RViz2 Fixed Frame `map` und Map-Display `/map` wählen. Bei Bedarf Durability
 
 Für die Fortsetzung einer SLAM-Sitzung wird zusätzlich der serialisierte Pose-Graph benötigt. Eine Bildkarte allein reicht hierfür nicht.
 
-
 ## Nächster Schritt
 
-[T13 – SLAM mit realem Mobi]({{ '/tutorials/slam/real.html' | relative_url }})
+[T15 – SLAM mit realem Mobi]({{ '/tutorials/slam/real.html' | relative_url }})

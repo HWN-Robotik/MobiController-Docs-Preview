@@ -35,4 +35,4 @@ Die Installation allein ermöglicht noch keine autonome Fahrt. Dafür sind eine 
 
 ## Nächster Schritt
 
-[Erste Schritte]({{ '/setup/setup.html' | relative_url }})
+[MATLAB einrichten]({{ '/ros2/matlab.html' | relative_url }})

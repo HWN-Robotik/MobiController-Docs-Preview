@@ -7,6 +7,8 @@ nav_order: 4
 
 # T4 – Funktionstest am realen Mobi
 
+**Themenbereich:** Inbetriebnahme und manuelle Steuerung
+
 Prüfe die wichtigsten ROS2-Funktionen von `mobi-sigma` ohne Fahrbewegung. Die Befehle gelten für den Entwicklungs-PC `roblab01` und den Roboter `mobi-sigma`.
 
 ## Voraussetzungen
@@ -108,7 +110,6 @@ ros2 topic echo /encoders --once
 | Encoder | OK / Fehler |
 
 Bei einem Fehler den ausgeführten Befehl und die Terminalausgabe dokumentieren. Ein fehlendes Topic kann auch bedeuten, dass der zugehörige Treiber nicht gestartet ist.
-
 
 ## Nächster Schritt
 

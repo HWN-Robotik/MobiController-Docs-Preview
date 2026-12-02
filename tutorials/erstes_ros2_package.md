@@ -7,6 +7,8 @@ nav_order: 1
 
 # T1 – Erstes ROS2-Package erstellen
 
+**Themenbereich:** ROS2-Grundlagen und Visualisierung
+
 Wir erstellen ein Python-Package mit einer ROS2-Node, die jede Sekunde eine Nachricht veröffentlicht.
 
 ## Voraussetzungen
@@ -139,7 +141,6 @@ ros2 topic echo /mobi_hello
 | `No executable found` | `entry_points` in `setup.py` prüfen und erneut bauen |
 | Keine Topic-Nachrichten | Prüfen, ob die Node im ersten Terminal läuft |
 | Python-Importfehler | `rclpy` und `std_msgs` sowie den Build prüfen |
-
 
 ## Nächster Schritt
 

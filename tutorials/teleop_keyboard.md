@@ -6,6 +6,8 @@ nav_order: 5
 ---
 
 # T5 – Tastatursteuerung mit Teleop
+
+**Themenbereich:** Inbetriebnahme und manuelle Steuerung
 {: .no_toc }
 
 ## Inhalt
@@ -40,4 +42,4 @@ Entwickle die Einheitenumrechnung von m/s und rad/s in die laut Firmware erwarte
 
 ## Nächster Schritt
 
-[T6 – IMU kalibrieren]({{ '/tutorials/imu_calib.html' | relative_url }})
+[T6 – Steuerung mit Gamepad]({{ '/tutorials/gamepad/gamepad.html' | relative_url }})

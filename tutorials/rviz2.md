@@ -7,6 +7,8 @@ nav_order: 2
 
 # T2 – RViz2 – ROS2-Daten visualisieren
 
+**Themenbereich:** ROS2-Grundlagen und Visualisierung
+
 Mit RViz2 ROS2-Sensordaten des virtuellen Mobi anzeigen und die Bedeutung von Topics, Frames und Displays kennenlernen.
 
 ## ROS2-Kommunikation isolieren
@@ -104,7 +106,6 @@ ros2 topic echo /tf --once
 | Fixed-Frame-Fehler | Vorhandene Frames und TF prüfen |
 | Ultraschall fehlt | Ultraschall-Konverter starten und Range-Topics prüfen |
 | RViz2-Konfiguration fehlt | Pfad `~/ros2_ws/src/mobi_sim_ultrasonic/rviz/` kontrollieren |
-
 
 ## Nächster Schritt
 
