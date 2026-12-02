@@ -9,9 +9,19 @@ nav_order: 11
 
 **Themenbereich:** Kinematik und Positionsbestimmung
 
-## Ziel
+[PDF herunterladen]({{ '/assets/pdf/tutorials/T11.pdf' | relative_url }}) <!-- pdf-download -->
 
-Kombiniere Radodometrie und IMU mit einem Extended Kalman Filter (EKF). Untersuche, ob die fusionierte Odometrie gegenüber der reinen Radodometrie genauer und robuster ist. Entwickle eine eigene Konfiguration für das zugeteilte Fahrwerk.
+## Aufgabenstellung
+
+Kombiniere Radodometrie und IMU mittels EKF und untersuche die Qualität der Schätzung. Kombiniere Radodometrie und IMU mit einem Extended Kalman Filter (EKF). Untersuche, ob die fusionierte Odometrie gegenüber der reinen Radodometrie genauer und robuster ist. Entwickle eine eigene Konfiguration für das zugeteilte Fahrwerk.
+
+## Lernziele
+
+Nach Abschluss dieses Tutorials kannst du:
+
+- Kovarianzen bestimmen.
+- Robot_localization konfigurieren.
+- Odometrie vergleichen.
 
 ## Voraussetzungen
 
@@ -159,6 +169,10 @@ Reale Fahrtests erst nach Freigabe, geprüfter Einheitenumrechnung aus T5 und si
 - Begründete Auswahlmasken, Messunsicherheiten und TF-Baum
 - RViz2-Vergleich und Messwerttabelle für mindestens zwei Filterkonfigurationen
 - Fehleranalyse und Bewertung der Grenzen des verwendeten Modells
+
+## Erwartetes Ergebnis
+
+Eine reproduzierbare Konfiguration liefert /odometry/filtered und dokumentierte Vergleichsmessungen.
 
 ## Nächster Schritt
 

@@ -9,9 +9,19 @@ nav_order: 19
 
 **Themenbereich:** MATLAB und ROS2
 
-## Ziel
+[PDF herunterladen]({{ '/assets/pdf/tutorials/T19.pdf' | relative_url }}) <!-- pdf-download -->
 
-Sensordaten von Mobi empfangen, visualisieren und speichern. Fahrbefehle zunächst nur auf einem Testtopic erzeugen.
+## Aufgabenstellung
+
+Erfasse Mobi-Sensordaten in MATLAB und speichere sie zur Auswertung. Sensordaten von Mobi empfangen, visualisieren und speichern. Fahrbefehle zunächst nur auf einem Testtopic erzeugen.
+
+## Lernziele
+
+Nach Abschluss dieses Tutorials kannst du:
+
+- QoS prüfen.
+- IMU-Daten erfassen.
+- Diagramme und CSV erzeugen.
 
 ## Voraussetzungen
 
@@ -68,6 +78,10 @@ Im ROS2-Terminal mit `ros2 topic echo /matlab_test/twist` prüfen. Dieses Testto
 ## Abgabe
 
 MATLAB-Skript, CSV-Datei, Diagramme, dokumentierte Nachrichtentypen und QoS sowie eine Prüfung des Test-Steuerbefehls. Alle Nodes nach dem Test mit `clear pub imu node` beenden.
+
+## Erwartetes Ergebnis
+
+Ein Skript erzeugt Diagramm und CSV; ein Twist-Befehl wird ausschließlich auf dem Testtopic geprüft.
 
 ## Nächster Schritt
 

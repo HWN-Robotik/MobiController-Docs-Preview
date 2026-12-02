@@ -10,13 +10,19 @@ nav_order: 7
 **Themenbereich:** Sensorik
 {: .no_toc }
 
-## Inhalt
-{: .no_toc .text-delta }
+[PDF herunterladen]({{ '/assets/pdf/tutorials/T07.pdf' | relative_url }}) <!-- pdf-download -->
 
-1. TOC
-{:toc}
+## Aufgabenstellung
 
----
+Kalibriere die IMU als Grundlage für Orientierungsschätzung und Sensorfusion.
+
+## Lernziele
+
+Nach Abschluss dieses Tutorials kannst du:
+
+- Kalibrierungszustand beurteilen.
+- Services identifizieren.
+- Kalibrierungsdaten sichern.
 
 ## Einleitung
 
@@ -34,6 +40,10 @@ Der Kalibrierungsstatus kann mit [/imu_get_calib_status]({{ '/firmware/interface
 
 Die Kalibrationsdaten können mit den Services [/imu_get_calib_data]({{ '/firmware/interfaces.html' | relative_url }}#imu_get_calib_data) und [/imu_set_calib_data]({{ '/firmware/interfaces.html' | relative_url }}#imu_set_calib_data) abgerufen und wieder gesetzt werden.
 Dies ermöglicht es, die Daten lokal abzuspeichern, damit die IMU nicht nach jedem neustart erneut kalibriert werden muss.
+
+## Erwartetes Ergebnis
+
+Kalibrierungszustand und Speicherung sind entsprechend der verfügbaren Firmware dokumentiert.
 
 ## Nächster Schritt
 

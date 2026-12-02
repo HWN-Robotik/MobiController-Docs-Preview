@@ -9,9 +9,19 @@ nav_order: 10
 
 **Themenbereich:** Kinematik und Positionsbestimmung
 
-## Ziel
+[PDF herunterladen]({{ '/assets/pdf/tutorials/T10.pdf' | relative_url }}) <!-- pdf-download -->
 
-Entwickle eine ROS2-Node, die aus den Encoderwerten eines Mobi die Geschwindigkeit und relative Pose berechnet. Implementiere die Vorwärtskinematik und prüfe die inverse Kinematik zunächst rechnerisch. Die Lösung soll über Parameter an das jeweilige Fahrwerk angepasst werden können.
+## Aufgabenstellung
+
+Entwickle für ein Hangfa-Discovery-Fahrwerk eine Node zur Positionsschätzung aus Encoderwerten. Entwickle eine ROS2-Node, die aus den Encoderwerten eines Mobi die Geschwindigkeit und relative Pose berechnet. Implementiere die Vorwärtskinematik und prüfe die inverse Kinematik zunächst rechnerisch. Die Lösung soll über Parameter an das jeweilige Fahrwerk angepasst werden können.
+
+## Lernziele
+
+Nach Abschluss dieses Tutorials kannst du:
+
+- Geometrie ermitteln.
+- Kinematik implementieren.
+- Odometrie und TF prüfen.
 
 ## Voraussetzungen
 
@@ -145,6 +155,10 @@ Fahrbewegungen nur mit geprüfter Einheitenumrechnung aus T5, freiem Fahrbereich
 - Diskussion von Schlupf, Drift und Grenzen des Modells
 
 Die konkrete Implementierung und Kalibrierung sind Teil der Aufgabe. Ein realer Fahrtest ist erst nach Freigabe erforderlich.
+
+## Erwartetes Ergebnis
+
+Eine Node veröffentlicht Radodometrie auf /wheel/odom; Parameter und Fehler sind dokumentiert.
 
 ## Nächster Schritt
 

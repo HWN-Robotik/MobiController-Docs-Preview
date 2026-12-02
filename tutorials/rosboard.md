@@ -9,7 +9,19 @@ nav_order: 3
 
 **Themenbereich:** ROS2-Grundlagen und Visualisierung
 
-Mit ROSboard ausgewählte ROS2-Topics im Webbrowser beobachten. Anders als RViz2 benötigt die Anzeige auf dem Client keine RViz2-Installation.
+[PDF herunterladen]({{ '/assets/pdf/tutorials/T03.pdf' | relative_url }}) <!-- pdf-download -->
+
+## Aufgabenstellung
+
+Richte ROSboard ein und beobachte ROS2-Daten im Browser. Mit ROSboard ausgewählte ROS2-Topics im Webbrowser beobachten. Anders als RViz2 benötigt die Anzeige auf dem Client keine RViz2-Installation.
+
+## Lernziele
+
+Nach Abschluss dieses Tutorials kannst du:
+
+- Webserver starten.
+- Topics auswählen.
+- Netzwerkzugriff prüfen.
 
 ## Voraussetzungen
 
@@ -93,6 +105,10 @@ Wenn ROSboard auf `roblab01` läuft, kann die Oberfläche im Labornetz gegebenen
 | Browser nicht erreichbar | Laufenden Prozess, Port `8888` und Firewall prüfen |
 | Keine Topics | `ros2 topic list`, ROS-Domain und Static Peers prüfen |
 | Topic ohne passende Ansicht | Nachrichtentyp und ROSboard-Viewer prüfen |
+
+## Erwartetes Ergebnis
+
+Laufende Testnachrichten und bei verfügbarer Laborverbindung Mobi-Sensordaten sind sichtbar.
 
 ## Nächster Schritt
 

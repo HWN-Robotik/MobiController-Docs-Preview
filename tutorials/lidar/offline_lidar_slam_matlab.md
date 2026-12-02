@@ -10,13 +10,19 @@ nav_order: 21
 **Themenbereich:** MATLAB und ROS2
 {: .no_toc }
 
-## Inhalt
-{: .no_toc .text-delta }
+[PDF herunterladen]({{ '/assets/pdf/tutorials/T21.pdf' | relative_url }}) <!-- pdf-download -->
 
-1. TOC
-{:toc}
+## Aufgabenstellung
 
----
+Erzeuge aus aufgezeichneten LiDAR-Daten eine Karte und einen Roboterpfad in MATLAB.
+
+## Lernziele
+
+Nach Abschluss dieses Tutorials kannst du:
+
+- ROS-Bag einlesen.
+- Skriptparameter variieren.
+- Karte interpretieren.
 
 ## Voraussetzungen
 
@@ -52,6 +58,10 @@ Nachdem alle Anpassungen wie gewünscht erfolgt sind, kann das Script ausgeführ
 
 ![Figure 1 - Pointcloud]({{ '/assets/imgs/lidar/matlab_slam_offline_pointcloud.png' | relative_url }} "Figure 1")
 ![Figure 2 - Occupancy Map]({{ '/assets/imgs/lidar/matlab_slam_offline_occ_map.png' | relative_url }} "Figure 2")
+
+## Erwartetes Ergebnis
+
+Bei kompatiblem Skript erscheinen Scanüberlagerung, Pfad und Belegungskarte.
 
 ## Nächster Schritt
 

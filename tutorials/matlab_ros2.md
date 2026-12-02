@@ -9,9 +9,19 @@ nav_order: 18
 
 **Themenbereich:** MATLAB und ROS2
 
-## Ziel
+[PDF herunterladen]({{ '/assets/pdf/tutorials/T18.pdf' | relative_url }}) <!-- pdf-download -->
 
-Eine MATLAB-Node erstellen und Nachrichten in beide Richtungen mit ROS2 Jazzy austauschen. Keine Fahrbefehle senden.
+## Aufgabenstellung
+
+Verbinde MATLAB mit ROS2 und tausche Textnachrichten in beide Richtungen aus. Eine MATLAB-Node erstellen und Nachrichten in beide Richtungen mit ROS2 Jazzy austauschen. Keine Fahrbefehle senden.
+
+## Lernziele
+
+Nach Abschluss dieses Tutorials kannst du:
+
+- Node erstellen.
+- Publisher und Subscriber nutzen.
+- Discovery prüfen.
 
 ## Voraussetzungen
 
@@ -73,6 +83,10 @@ Erwartet werden Nachrichten im Ubuntu-Terminal. Danach in MATLAB `clear pub sub 
 Domain, Middleware, Discovery, Firewall und Nachrichtentyp prüfen. Bei geänderten Einstellungen MATLAB vollständig neu starten. Dokumentiere beide Kommunikationsrichtungen, Terminalausgaben und die verwendete Konfiguration.
 
 <a href="https://www.mathworks.com/help/ros/gs/ros2-nodes.html" target="_blank" rel="noopener noreferrer">MathWorks ROS2-Netzwerkkommunikation</a>
+
+## Erwartetes Ergebnis
+
+MATLAB empfängt Hallo MATLAB und ROS2 empfängt Hallo ROS2.
 
 ## Nächster Schritt
 

@@ -10,13 +10,19 @@ nav_order: 9
 **Themenbereich:** Sensorik
 {: .no_toc }
 
-## Inhalt
-{: .no_toc .text-delta }
+[PDF herunterladen]({{ '/assets/pdf/tutorials/T09.pdf' | relative_url }}) <!-- pdf-download -->
 
-1. TOC
-{:toc}
+## Aufgabenstellung
 
----
+Binde eine USB-Webcam für spätere Bildverarbeitung über ROS2 ein.
+
+## Lernziele
+
+Nach Abschluss dieses Tutorials kannst du:
+
+- Kameragerät identifizieren.
+- Treiber starten.
+- Bildtopic prüfen.
 
 ## V4L2 Camera installieren
 
@@ -43,6 +49,10 @@ ros2 run v4l2_camera v4l2_camera_node
 ## Funktionsprüfung
 
 `ros2 topic list -t` ausführen und das Bildtopic in RViz2 als Image anzeigen. Gerätepfad und Zugriffsrechte bei Fehlern prüfen.
+
+## Erwartetes Ergebnis
+
+Kamerabilder sind über ein ROS2-Bildtopic sichtbar.
 
 ## Nächster Schritt
 

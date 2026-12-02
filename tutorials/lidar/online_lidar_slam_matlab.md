@@ -10,13 +10,19 @@ nav_order: 22
 **Themenbereich:** MATLAB und ROS2
 {: .no_toc }
 
-## Inhalt
-{: .no_toc .text-delta }
+[PDF herunterladen]({{ '/assets/pdf/tutorials/T22.pdf' | relative_url }}) <!-- pdf-download -->
 
-1. TOC
-{:toc}
+## Aufgabenstellung
 
----
+Verarbeite laufende LiDAR-Messungen mit MATLAB zu einer SLAM-Karte.
+
+## Lernziele
+
+Nach Abschluss dieses Tutorials kannst du:
+
+- Scan-Topic prüfen.
+- Live-Daten verarbeiten.
+- Kartenaufbau beobachten.
 
 ## Einleitung
 
@@ -46,6 +52,10 @@ Nun erscheinen zwei Fenster. Die `Figure 1` zeigt den online Slam. Die `Waitbar`
 
 ![Figure 1 - online SLAM]({{ '/assets/imgs/lidar/matlab_slam_figure.png' | relative_url }} "Figure 1")
 ![Waitbar - Running SLAM]({{ '/assets/imgs/lidar/matlab_cancel_running_slam.png' | relative_url }} "Waitbar")
+
+## Erwartetes Ergebnis
+
+Bei kompatiblem Skript aktualisiert sich die Karte und die Verarbeitung lässt sich beenden.
 
 ## Nächster Schritt
 

@@ -9,9 +9,19 @@ nav_order: 20
 
 **Themenbereich:** MATLAB und ROS2
 
-## Ziel
+[PDF herunterladen]({{ '/assets/pdf/tutorials/T20.pdf' | relative_url }}) <!-- pdf-download -->
 
-Eine eigene MATLAB-Anwendung entwickeln, die den realen Mobi über Tastatureingaben steuert. Die Anwendung soll Geschwindigkeiten begrenzen und bei ausbleibender Bedienung sicher anhalten.
+## Aufgabenstellung
+
+Entwickle eine MATLAB-Tastatursteuerung mit sicherer Fahrfreigabe. Eine eigene MATLAB-Anwendung entwickeln, die den realen Mobi über Tastatureingaben steuert. Die Anwendung soll Geschwindigkeiten begrenzen und bei ausbleibender Bedienung sicher anhalten.
+
+## Lernziele
+
+Nach Abschluss dieses Tutorials kannst du:
+
+- Callbacks und Timer nutzen.
+- Einheiten umrechnen.
+- Stopp und Ausfall prüfen.
 
 ## Voraussetzungen
 
@@ -87,6 +97,10 @@ Freien Fahrbereich, geringe Geschwindigkeit, Aufsicht und eine unabhängige erre
 MATLAB-Skript, Tastenbelegung, dokumentierte Einheitenumrechnung, Geschwindigkeitsgrenzen und Testprotokoll einschließlich Stopp- und Ausfalltests. Die vollständige Implementierung ist eine studentische Aufgabe.
 
 <a href="https://www.mathworks.com/help/ros/" target="_blank" rel="noopener noreferrer">MathWorks ROS Toolbox</a> · <a href="https://www.mathworks.com/help/matlab/ref/matlab.ui.figure-properties.html" target="_blank" rel="noopener noreferrer">MATLAB-Fenstereigenschaften</a>
+
+## Erwartetes Ergebnis
+
+Ein Skript und Testprotokoll liegen vor; reale Fahrt erst nach bestätigtem Watchdog und Freigabe.
 
 ## Nächster Schritt
 

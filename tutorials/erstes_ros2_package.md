@@ -9,7 +9,19 @@ nav_order: 1
 
 **Themenbereich:** ROS2-Grundlagen und Visualisierung
 
-Wir erstellen ein Python-Package mit einer ROS2-Node, die jede Sekunde eine Nachricht veröffentlicht.
+[PDF herunterladen]({{ '/assets/pdf/tutorials/T01.pdf' | relative_url }}) <!-- pdf-download -->
+
+## Aufgabenstellung
+
+Erstelle ein Python-Package, das regelmäßig ROS2-Nachrichten veröffentlicht. Wir erstellen ein Python-Package mit einer ROS2-Node, die jede Sekunde eine Nachricht veröffentlicht.
+
+## Lernziele
+
+Nach Abschluss dieses Tutorials kannst du:
+
+- Package erstellen.
+- Publisher und Timer programmieren.
+- Build und Topic prüfen.
 
 ## Voraussetzungen
 
@@ -141,6 +153,10 @@ ros2 topic echo /mobi_hello
 | `No executable found` | `entry_points` in `setup.py` prüfen und erneut bauen |
 | Keine Topic-Nachrichten | Prüfen, ob die Node im ersten Terminal läuft |
 | Python-Importfehler | `rclpy` und `std_msgs` sowie den Build prüfen |
+
+## Erwartetes Ergebnis
+
+mobi_hello lässt sich starten und veröffentlicht nummerierte Nachrichten.
 
 ## Nächster Schritt
 

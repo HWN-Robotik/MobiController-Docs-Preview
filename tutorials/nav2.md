@@ -9,9 +9,19 @@ nav_order: 17
 
 **Themenbereich:** Autonome Navigation
 
-## Ziel
+[PDF herunterladen]({{ '/assets/pdf/tutorials/T17.pdf' | relative_url }}) <!-- pdf-download -->
 
-Den virtuellen Mobi im Robotiklabor auf einer gespeicherten Karte lokalisieren und autonom zu Zielpositionen navigieren lassen. Die Mobi-spezifische Konfiguration ist selbst zu entwickeln.
+## Aufgabenstellung
+
+Konfiguriere Nav2 für den virtuellen Mobi und untersuche autonome Zielnavigation. Den virtuellen Mobi im Robotiklabor auf einer gespeicherten Karte lokalisieren und autonom zu Zielpositionen navigieren lassen. Die Mobi-spezifische Konfiguration ist selbst zu entwickeln.
+
+## Lernziele
+
+Nach Abschluss dieses Tutorials kannst du:
+
+- Lokalisierung einrichten.
+- Costmaps konfigurieren.
+- Navigation prüfen.
 
 ## Voraussetzungen
 
@@ -101,6 +111,10 @@ ros2 lifecycle get /controller_server
 Eigene YAML-Konfiguration, verwendete Karte, RViz2-Screenshot mit Pfad, dokumentierte Zielabweichung und Beschreibung eines Fehlers samt Lösung. Vergleiche zwei Inflationsradien bei unveränderter Roboterkontur.
 
 [Nav2-Dokumentation](https://docs.nav2.org/){:target="_blank" rel="noopener noreferrer"}
+
+## Erwartetes Ergebnis
+
+Eine eigene Nav2-Konfiguration ermöglicht dokumentierte Navigationsversuche in der Simulation.
 
 ## Nächster Schritt
 

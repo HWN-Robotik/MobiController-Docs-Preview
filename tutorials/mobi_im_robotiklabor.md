@@ -9,7 +9,19 @@ nav_order: 13
 
 **Themenbereich:** Simulation, Kartierung und SLAM
 
-Entwickle eine gemeinsame Startkonfiguration für das virtuelle Robotiklabor und den virtuellen Mobi. Die beiden Simulationspackages bleiben unabhängig. Die Integration ist deine Aufgabe.
+[PDF herunterladen]({{ '/assets/pdf/tutorials/T13.pdf' | relative_url }}) <!-- pdf-download -->
+
+## Aufgabenstellung
+
+Integriere virtuelles Labor und Mobi in einer eigenen Startkonfiguration. Entwickle eine gemeinsame Startkonfiguration für das virtuelle Robotiklabor und den virtuellen Mobi. Die beiden Simulationspackages bleiben unabhängig. Die Integration ist deine Aufgabe.
+
+## Lernziele
+
+Nach Abschluss dieses Tutorials kannst du:
+
+- Launch-Dateien analysieren.
+- Welt und Roboter starten.
+- Sensoren und TF prüfen.
 
 ## Voraussetzungen
 
@@ -125,6 +137,10 @@ Vergleiche sie mit `maps/robotiklabor.yaml` und der zugehörigen Referenzkarte a
 - Beschreibung aufgetretener Fehler und ihrer Behebung
 
 **Prüfstatus** Die gemeinsame Simulation wurde noch nicht praktisch getestet. Dokumentiere Abweichungen von den erwarteten Ergebnissen.
+
+## Erwartetes Ergebnis
+
+Ein eigenes Integrationspackage startet den Mobi im Labor; Fahrtest und Kartenvergleich sind dokumentiert.
 
 ## Nächster Schritt
 

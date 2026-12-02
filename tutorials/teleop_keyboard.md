@@ -10,13 +10,19 @@ nav_order: 5
 **Themenbereich:** Inbetriebnahme und manuelle Steuerung
 {: .no_toc }
 
-## Inhalt
-{: .no_toc .text-delta }
+[PDF herunterladen]({{ '/assets/pdf/tutorials/T05.pdf' | relative_url }}) <!-- pdf-download -->
 
-1. TOC
-{:toc}
+## Aufgabenstellung
 
----
+Entwickle die Steuerkette für die Tastaturbedienung des Mobi einschließlich Einheitenumrechnung.
+
+## Lernziele
+
+Nach Abschluss dieses Tutorials kannst du:
+
+- Twist interpretieren.
+- Einheiten umrechnen.
+- Stopp prüfen.
 
 ## Voraussetzungen
 
@@ -39,6 +45,10 @@ In einem zweiten Terminal derselben ROS-Domain `ros2 topic echo /teleop_raw` aus
 ## Aufgabe
 
 Entwickle die Einheitenumrechnung von m/s und rad/s in die laut Firmware erwarteten mm/s und mrad/s. Prüfe die gesamte Steuerkette ohne Bewegung. Erst nach erfolgreicher Prüfung und unter Aufsicht den [Fahrtest]({{ '/setup/teleop_test.html' | relative_url }}) durchführen.
+
+## Erwartetes Ergebnis
+
+Testnachrichten belegen die korrekte Umrechnung; reale Fahrt erst nach Freigabe.
 
 ## Nächster Schritt
 

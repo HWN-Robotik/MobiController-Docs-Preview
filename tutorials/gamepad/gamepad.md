@@ -9,7 +9,19 @@ nav_order: 6
 
 **Themenbereich:** Inbetriebnahme und manuelle Steuerung
 
-Ziel ist die Steuerung über ein Gamepad. Prüfe zunächst die Eingaben und Geschwindigkeitsbefehle ohne Fahrbewegung. Die Einheitenumrechnung für den realen Mobi muss vor einem Fahrtest geprüft sein. Die folgenden älteren Treiberanweisungen sind unter Ubuntu 24.04 noch nicht verifiziert.
+[PDF herunterladen]({{ '/assets/pdf/tutorials/T06.pdf' | relative_url }}) <!-- pdf-download -->
+
+## Aufgabenstellung
+
+Setze Gamepad-Eingaben in ROS2-Geschwindigkeitsbefehle um. Ziel ist die Steuerung über ein Gamepad. Prüfe zunächst die Eingaben und Geschwindigkeitsbefehle ohne Fahrbewegung. Die Einheitenumrechnung für den realen Mobi muss vor einem Fahrtest geprüft sein. Die folgenden älteren Treiberanweisungen sind unter Ubuntu 24.04 noch nicht verifiziert.
+
+## Lernziele
+
+Nach Abschluss dieses Tutorials kannst du:
+
+- Joy-Nachrichten auswerten.
+- Achsen zuordnen.
+- Freigabetasten prüfen.
 
 ## Xbox-Gamepad und Treiber
 
@@ -354,6 +366,10 @@ ros2 launch teleop_twist_joy teleop-launch.py config_filepath:="$HOME/ros2_ws/sr
 ```
 
 Es empfiehlt sich die `teleop_twist_joy` gemeinsam mit der `joy_node` mit einem *Launchfile* zu starten.
+
+## Erwartetes Ergebnis
+
+Joy- und Twist-Nachrichten reagieren nachvollziehbar auf Eingaben in isolierter Umgebung.
 
 ## Nächster Schritt
 

@@ -9,7 +9,19 @@ nav_order: 2
 
 **Themenbereich:** ROS2-Grundlagen und Visualisierung
 
-Mit RViz2 ROS2-Sensordaten des virtuellen Mobi anzeigen und die Bedeutung von Topics, Frames und Displays kennenlernen.
+[PDF herunterladen]({{ '/assets/pdf/tutorials/T02.pdf' | relative_url }}) <!-- pdf-download -->
+
+## Aufgabenstellung
+
+Visualisiere Modell und Sensordaten des virtuellen Mobi in RViz2. Mit RViz2 ROS2-Sensordaten des virtuellen Mobi anzeigen und die Bedeutung von Topics, Frames und Displays kennenlernen.
+
+## Lernziele
+
+Nach Abschluss dieses Tutorials kannst du:
+
+- Displays konfigurieren.
+- Topics zuordnen.
+- TF und Fixed Frame prüfen.
 
 ## ROS2-Kommunikation isolieren
 
@@ -106,6 +118,10 @@ ros2 topic echo /tf --once
 | Fixed-Frame-Fehler | Vorhandene Frames und TF prüfen |
 | Ultraschall fehlt | Ultraschall-Konverter starten und Range-Topics prüfen |
 | RViz2-Konfiguration fehlt | Pfad `~/ros2_ws/src/mobi_sim_ultrasonic/rviz/` kontrollieren |
+
+## Erwartetes Ergebnis
+
+Eine eigene RViz2-Konfiguration zeigt Modell und verfügbare Sensordaten.
 
 ## Nächster Schritt
 

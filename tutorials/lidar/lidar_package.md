@@ -10,13 +10,19 @@ nav_order: 8
 **Themenbereich:** Sensorik
 {: .no_toc }
 
-## Inhalt
-{: .no_toc .text-delta }
+[PDF herunterladen]({{ '/assets/pdf/tutorials/T08.pdf' | relative_url }}) <!-- pdf-download -->
 
-1. TOC
-{:toc}
+## Aufgabenstellung
 
----
+Richte den LiDAR-Treiber ein und prüfe die Lasermessungen.
+
+## Lernziele
+
+Nach Abschluss dieses Tutorials kannst du:
+
+- Treiber bauen.
+- Scan-Nachrichten prüfen.
+- Messdaten visualisieren.
 
 ## Slamtec LiDAR A2M8
 
@@ -96,6 +102,10 @@ ros2 run sllidar_ros2 sllidar_node --ros-args \
 ## Funktionsprüfung
 
 `ros2 topic echo /scan --once --qos-reliability best_effort` ausführen. Der Treiberbuild und die Gerätekonfiguration sind unter Jazzy noch praktisch zu prüfen.
+
+## Erwartetes Ergebnis
+
+Das Scan-Topic liefert nachvollziehbare Entfernungsdaten.
 
 ## Nächster Schritt
 

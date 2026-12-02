@@ -9,6 +9,20 @@ nav_order: 14
 
 **Themenbereich:** Simulation, Kartierung und SLAM
 
+[PDF herunterladen]({{ '/assets/pdf/tutorials/T14.pdf' | relative_url }}) <!-- pdf-download -->
+
+## Aufgabenstellung
+
+Erzeuge mit SLAM Toolbox eine Karte aus simulierten LiDAR-Daten.
+
+## Lernziele
+
+Nach Abschluss dieses Tutorials kannst du:
+
+- Scan und TF prüfen.
+- SLAM konfigurieren.
+- Kartenaufbau beobachten.
+
 ## Simulation vorbereiten
 
 Voraussetzung ist die [installierte Mobi-Simulation]({{ '/mobi_virtuell/installation.html' | relative_url }}). Verwende eine separate ROS-Domain ohne reale Roboter. Domain 42 ist ein Beispiel. Alle Simulations-Nodes laufen lokal auf demselben PC. Vor Fahrbefehlen die Teilnehmer mit `ros2 topic info /cmd_vel -v` prüfen. Setze in jedem Terminal dieselben Variablen:
@@ -123,6 +137,10 @@ Fahre langsam an den Hindernissen entlang und kehre zum Startbereich zurück. Be
 | RViz2 meldet fehlenden Frame | Fixed Frame und `use_sim_time` prüfen |
 
 **Übung** Vergleiche die Karte vor und nach der Rückkehr zum Startbereich. Erkläre mögliche Unterschiede.
+
+## Erwartetes Ergebnis
+
+Bei vollständiger TF-Kette entsteht eine Belegungskarte auf /map.
 
 ## Nächster Schritt
 

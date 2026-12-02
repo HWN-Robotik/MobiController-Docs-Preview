@@ -9,9 +9,19 @@ nav_order: 12
 
 **Themenbereich:** Kinematik und Positionsbestimmung
 
-## Ziel
+[PDF herunterladen]({{ '/assets/pdf/tutorials/T12.pdf' | relative_url }}) <!-- pdf-download -->
 
-Position und Orientierung des Mobi aus dem Bild der Deckenkamera in metrischen Laborkoordinaten bestimmen. Die Kalibrierung und Auswertung sind selbst zu implementieren.
+## Aufgabenstellung
+
+Bestimme Position und Orientierung des Mobi aus dem Bild der Deckenkamera. Position und Orientierung des Mobi aus dem Bild der Deckenkamera in metrischen Laborkoordinaten bestimmen. Die Kalibrierung und Auswertung sind selbst zu implementieren.
+
+## Lernziele
+
+Nach Abschluss dieses Tutorials kannst du:
+
+- Marker erkennen.
+- Kamera kalibrieren.
+- Laborkoordinaten bestimmen.
 
 ## Voraussetzungen
 
@@ -62,6 +72,10 @@ Prüfe mindestens fünf unabhängige Positionen und mehrere Orientierungen bei s
 ## Abgabe
 
 Python-Code, Kalibrierdaten, Skizze des Labor-Frames, Messwerttabelle und Fehlerauswertung. Dokumentiere Markergröße, Kameraauflösung und Grenzen der Methode. Eine vollständige Musterlösung wird nicht vorgegeben.
+
+## Erwartetes Ergebnis
+
+Ein Programm liefert metrische Position und Orientierung mit dokumentierten Messabweichungen.
 
 ## Nächster Schritt
 
