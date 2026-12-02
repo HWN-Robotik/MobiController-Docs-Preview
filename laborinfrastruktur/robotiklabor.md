@@ -70,6 +70,8 @@ In RViz2 `Fixed Frame` auf `map` setzen und die Anzeige `Map` mit Topic `/map` h
 
 Das separate [Mobi-Modell]({{ '/mobi_virtuell/mobi_virtuell.html' | relative_url }}) benötigt einen Launch mit auswählbarer Welt und angepassten weltabhängigen Bridge-Pfaden. Die gemeinsame Simulation ist noch nicht praktisch geprüft. Keine zweite Gazebo-Instanz für den Roboter starten.
 
+Die Integration ist Gegenstand des Tutorials [Mobi im virtuellen Robotiklabor]({{ '/tutorials/mobi_im_robotiklabor.html' | relative_url }}).
+
 ## Nächster Schritt
 
 [Pozyx]({{ '/laborinfrastruktur/pozyx.html' | relative_url }})

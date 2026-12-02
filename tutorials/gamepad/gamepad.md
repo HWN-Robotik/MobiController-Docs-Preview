@@ -3,7 +3,7 @@ layout: default
 title: Gamepad
 has_children: true
 parent: Tutorials
-nav_order: 8
+nav_order: 10
 ---
 # Gamepad
 
