@@ -1,28 +1,46 @@
 ---
+layout: default
 title: Deckenkamera
-layout: home
-nav_order: 1
 parent: Infrastruktur
+nav_order: 2
 ---
 
 # Deckenkamera
 
-Es gibt zwei Möglichkeiten, auf die Deckenkamera zuzugreifen:
+Die Deckenkamera stellt ein Webinterface und einen RTSP-Videostream bereit. Voraussetzung ist der Zugriff auf das Labornetz. Zugangsdaten werden in der Lehrveranstaltung bekanntgegeben.
 
-## Web-Interface
+## Webinterface
 
-![Deckenkamera]({{ '/assets/imgs/robotiklabor/deckenkamera_webinterface.png' | relative_url }} "Webinterface der Deckenkamera")
+[Webinterface öffnen](https://10.94.160.3){:target="_blank" rel="noopener noreferrer"}
 
-URL: <https://10.94.160.3> (Zugangsdaten werden in der jeweiligen Lehrveranstaltung bekanntgegeben).
+![Webinterface der Deckenkamera]({{ '/assets/imgs/robotiklabor/deckenkamera_webinterface.png' | relative_url }})
 
-{: .note}
-**Zertifikatswarnung:** Die Deckenkamera benutzt ein self-signed TLS-Zertifikat. Beim Zugriff über den Browser kann daher eine Warnung wegen eines ungültigen bzw. unbekannten Zertifikats erscheinen. Diese Warnung kann ignoriert bzw. eine entsprechende Ausnahme für diese URL hinzugefügt werden.
+Mit den bereitgestellten Zugangsdaten anmelden und das Livebild öffnen.
 
+**Hinweis** Die Kamera verwendet laut bisheriger Dokumentation ein selbstsigniertes TLS-Zertifikat. Vor einer Ausnahme die Identität der Kamera mit der Laborbetreuung prüfen.
 
-## RTSP-Stream
+## RTSP-Videostream
 
-Der RTSP-Stream beinhaltet nur die Bilddaten und kann in Applikationen wie Matlab (z.B. mit dem [ipcam-Package](https://de.mathworks.com/help/matlab/supportpkg/ipcamera.ipcam.html){:target="_blank" rel="noopener noreferrer"}) oder eigenen Programmen (in Python z.B. mit den Packages [opencv-python](https://pypi.org/project/opencv-python/){:target="_blank" rel="noopener noreferrer"} oder [rtsp](https://pypi.org/project/rtsp/){:target="_blank" rel="noopener noreferrer"}) verwendet werden.
+```text
+rtsp://10.94.160.3:554/h264Preview_01_main
+```
 
-URL: `rtsp://10.94.160.3:554/h264Preview_01_main` (Benutzername und Passwort werden in der jeweiligen Lehrveranstaltung bekanntgegeben)
+Den Stream in einem RTSP-fähigen Client öffnen und die Zugangsdaten eingeben. Falls der Client Zugangsdaten in der URL benötigt, lautet das Schema:
 
-Manche Clients benötigen Username und Passwort direkt in der URL, in diesem Fall hat die URL folgende Struktur: `rtsp://benutzername:passwort@10.94.160.3:554/h264Preview_01_main`
+```text
+rtsp://benutzername:passwort@10.94.160.3:554/h264Preview_01_main
+```
+
+Keine Zugangsdaten in Quellcode oder Git speichern.
+
+Für eigene Anwendungen eignen sich [MATLAB ipcam](https://de.mathworks.com/help/matlab/supportpkg/ipcamera.ipcam.html){:target="_blank" rel="noopener noreferrer"} und [OpenCV für Python](https://pypi.org/project/opencv-python/){:target="_blank" rel="noopener noreferrer"}.
+
+## Funktionstest
+
+- Webinterface öffnen und Livebild prüfen.
+- RTSP-Stream öffnen und auf laufende Bildaktualisierung achten.
+- Bei Fehlern Netzwerkzugang, Zugangsdaten und Stream-Adresse prüfen.
+
+## Nächster Schritt
+
+[ArUco-Tags]({{ '/laborinfrastruktur/aruco.html' | relative_url }})

@@ -1,65 +1,76 @@
 ---
+layout: default
 title: Pozyx
-layout: home
-nav_order: 2
 parent: Infrastruktur
+nav_order: 5
 ---
 
 # Pozyx
-{: .no_toc }
 
- [Pozyx](www.pozyx.io) ist ein System für Realtime Location Tracking. Das Robotik-Labor benutzt die „Creator“-Produktlinie: <https://docs.pozyx.io/creator/getting-started>
+> **Aktuell nicht verfügbar** Das System Pozyx wurde vom Hersteller abgekündigt und steht daher aktuell nicht zur Verfügung. Die folgenden Anleitungen bleiben als Referenz erhalten.
 
-## Inhalt
-{: .no_toc }
+Pozyx dient zur Positionsbestimmung im Robotiklabor. Verwendet wird die Creator-Produktlinie.
 
-1. TOC
-{:toc}
+[Pozyx Creator – Dokumentation](https://docs.pozyx.io/creator/getting-started){:target="_blank" rel="noopener noreferrer"}
 
----
+## Referenzstationen (Anchors)
 
-## Anchors
+Fünf fest montierte Anchors bilden das vermessene Referenzsystem. Vor der Verwendung alle Anchors mit Strom versorgen. Ihre hinterlegten Positionen nicht verändern.
 
-Im Labor sind fünf Pozyx-Anchors fix an den Wänden montiert. Die Positionen dieser Anchors wurden vermessen und im Pozyx-Setup für das Labor eingetragen.
+## Mobile Sender (Tags)
 
-{: .note}
-Die Anchors sind normalerweise abgesteckt und müssen vor Verwendung des Pozyx-Systems erst mit dem Stromnetz verbunden werden.
+![Pozyx-Tag]({{ '/assets/imgs/robotiklabor/pozyx_tag.jpg' | relative_url }})
 
-## Tags
+In jedem Mobi ist laut Labordokumentation ein Tag eingebaut. Tags benötigen USB zur Stromversorgung. Ein Tag muss zusätzlich per USB mit dem Referenten-PC verbunden sein.
 
-Pozyx-Tags sind mobile Komponenten, deren Position innerhalb des Robotik-Labors getrackt werden kann:
+## System starten
 
-![Pozyx-Tag]({{site.url}}/assets/imgs/robotiklabor/pozyx_tag.jpg)
+1. Anchors mit Strom versorgen.
+2. Einen Tag per USB mit dem Referenten-PC verbinden.
+3. Pozyx Creator Controller auf dem Referenten-PC starten.
+4. Den Tag des Mobi mit Strom versorgen.
 
-Tags benötigen ein USB-Kabel, das jedoch nur zur Stromversorgung dient – grundsätzlich funktionieren die Tags autonom.
+## Positionen visualisieren
 
-{: .note}
-Ausnahme: Ein Tag muss via USB mit jenem Computer verbunden sein, auf dem die Pozyx-Controller-Applikation läuft.
+[Pozyx-Webinterface öffnen](https://app.pozyx.io){:target="_blank" rel="noopener noreferrer"}
 
-In jedem Mobi ist ein Pozyx-Tag eingebaut.
+Mit den in der Lehrveranstaltung bereitgestellten Zugangsdaten anmelden.
 
+![Pozyx-Visualisierung]({{ '/assets/imgs/robotiklabor/pozyx_visualisierung.png' | relative_url }})
 
-## Controller-Applikation
+Fehlende Anchors oder Tags über **Discover devices** suchen.
 
-Die Applikation **„Pozyx Creator Controller“** ist auf dem Referenten-PC installiert. Um das Pozyx-System verwenden zu können, muss diese Applikation gestartet werden, und ein (beliebiges) Pozyx-Tag muss via USB mit diesem PC verbunden sein.
+## Positionsdaten über MQTT
 
+Die Creator-Controller-Applikation veröffentlicht laut Labordokumentation die Positionsdaten aktiver Tags über MQTT. Mit [MQTT Explorer](https://mqtt-explorer.com/){:target="_blank" rel="noopener noreferrer"} verbinden.
 
-## Visualisierung
+| Einstellung | Wert |
+|---|---|
+| Protokoll | `mqtt://` |
+| Host | `10.94.160.107` |
+| Port | `1883` |
+| Benutzername und Passwort | Leer (dokumentierte Laborkonfiguration) |
 
-Unter <https://app.pozyx.io> ist ein Webinterface verfügbar, in dem Positionen der Anchors und Tags live visualisiert werden (Zugangsdaten werden in der jeweiligen Lehrveranstaltung bekanntgegeben):
+Nur im vorgesehenen Labornetz verwenden. Die Daten können auch mit [MATLAB mqttclient](https://de.mathworks.com/help/icomm/ug/icomm.mqtt.client.html){:target="_blank" rel="noopener noreferrer"} oder [ROS2 mqtt_client](https://github.com/ika-rwth-aachen/mqtt_client){:target="_blank" rel="noopener noreferrer"} verarbeitet werden. MQTT-Topic und Nachrichtenformat im Explorer prüfen.
 
-![Pozyx-Visualisierung]({{site.url}}/assets/imgs/robotiklabor/pozyx_visualisierung.png)
+## Positionsdaten über ROS2
 
-Falls nicht alle Anchors / Tags angezeigt werden, kann „Discover devices“ verwendet werden, um die fehlenden Devices zu finden.
+Die [ROS2-Schnittstellen]({{ '/firmware/interfaces.html' | relative_url }}) dokumentieren `/pozyx` als `geometry_msgs/msg/PoseStamped`. Bei laufendem Mobi und eingerichteter ROS2-Kommunikation auf dem Entwicklungs-PC prüfen.
 
+```bash
+ros2 topic info /pozyx
+ros2 topic echo /pozyx --once
+```
 
-## Positionsdaten via MQTT
+**Erwartet** Eine Positionsnachricht, sofern die Positionsbestimmung aktiv ist. MQTT und das ROS2-Topic sind getrennte Zugänge; eine automatische MQTT-ROS2-Weiterleitung ist nicht bestätigt.
 
-Die Pozyx-Applikation versendet die Positionsdaten aller aktiven Pozyx-Tags automatisch via MQTT. Diese Daten können zB mit der Applikation [MQTT-Explorer](https://mqtt-explorer.com/){:target="_blank" rel="noopener noreferrer"} visualisert werden. Connection-Info:
+## Funktionstest
 
-    Protocol: mqtt://
-    Host: 10.94.160.107 (= Referenten-PC)
-    Port: 1883
-    Username / Passwort bleiben leer
+- Fünf Anchors und den gewünschten Tag in der Visualisierung prüfen.
+- Aktualisierung der Position bei sicherer manueller Bewegung eines Tags beobachten.
+- MQTT-Nachrichten und gegebenenfalls ROS2-Positionsdaten prüfen.
+- Bei fehlenden Daten Stromversorgung, USB-Verbindung und Creator Controller kontrollieren.
 
-Mit diesen Connection-Infos können die Positionsdaten z.B. auch in Matlab (Package [mqttclient](https://de.mathworks.com/help/icomm/ug/icomm.mqtt.client.html){:target="_blank" rel="noopener noreferrer"}) oder mit dem ROS2-Package [mqtt_client](https://github.com/ika-rwth-aachen/mqtt_client){:target="_blank" rel="noopener noreferrer"} verwendet werden.
+## Nächster Schritt
+
+[Entwicklung]({{ '/entwicklung/entwicklung.html' | relative_url }})

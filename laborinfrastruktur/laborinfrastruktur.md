@@ -7,4 +7,4 @@ has_children: true
 
 # Infrastruktur
 
-Netzwerk, Pozyx und Deckenkamera im Robotiklabor.
+Netzwerk, Deckenkamera, virtuelles Robotiklabor und Lokalisierungssysteme im Robotiklabor.
