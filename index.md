@@ -44,6 +44,8 @@ Richte zuerst die [Entwicklungsumgebung]({{ '/ros2/ros2.html' | relative_url }})
   <div>Hardware und ROS2-Schnittstellen des realen Roboters.</div>
   <div><strong><a href="{{ '/mobi_virtuell/mobi_virtuell.html' | relative_url }}">Mobi – virtuell</a></strong></div>
   <div>Gazebo-Simulation, RViz2-Darstellung, Sensoren und ROS2-Topics.</div>
+  <div><strong><a href="{{ '/slam/slam.html' | relative_url }}">SLAM &amp; Navigation</a></strong></div>
+  <div>Kartierung, Koordinatensysteme, Lokalisierung und autonome Navigation.</div>
   <div><strong><a href="{{ '/laborinfrastruktur/laborinfrastruktur.html' | relative_url }}">Infrastruktur</a></strong></div>
   <div>Informationen zu Deckenkamera, Pozyx und Laborumgebung.</div>
 </div>

@@ -10,7 +10,7 @@ nav_order: 1
 ## Voraussetzungen
 
 - Ubuntu 24.04 mit ROS2 Jazzy
-- Gazebo Harmonic
+- [Gazebo Harmonic]({{ '/ros2/gazebo.html' | relative_url }})
 - ROS2-Workspace `~/ros2_ws`
 
 Die ROS2-Grundinstallation ist unter [Entwicklungsumgebung]({{ '/ros2/ros2.html' | relative_url }}) beschrieben.
@@ -22,12 +22,11 @@ sudo apt update
 sudo apt install -y \
   git python3-colcon-common-extensions python3-rosdep \
   ros-jazzy-xacro ros-jazzy-robot-state-publisher \
-  ros-jazzy-rviz2 ros-jazzy-ros-gz-sim ros-jazzy-ros-gz-bridge \
+  ros-jazzy-rviz2 \
   ros-jazzy-rclpy ros-jazzy-sensor-msgs \
   ros-jazzy-teleop-twist-keyboard
 ```
 
-Gazebo Harmonic muss zusätzlich gemäß der <a href="https://gazebosim.org/docs/harmonic/install_ubuntu/" target="_blank" rel="noopener noreferrer">offiziellen Gazebo-Anleitung</a> eingerichtet sein.
 
 ## Repository klonen
 

@@ -44,4 +44,6 @@ Voraussetzung ist die eingerichtete [SSH-Verbindung]({{ '/setup/ssh_einrichten.h
 
 ## Nächster Schritt
 
-[Erste Schritte]({{ '/setup/setup.html' | relative_url }})
+[Gazebo installieren]({{ '/ros2/gazebo.html' | relative_url }}) (optional)
+
+Ohne Simulation oder Navigation direkt zu [Erste Schritte]({{ '/setup/setup.html' | relative_url }}).

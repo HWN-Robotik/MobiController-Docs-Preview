@@ -9,6 +9,19 @@ nav_order: 2
 
 Gazebo simuliert den Roboter und seine Sensoren. RViz2 visualisiert die ROS2-Daten. Beide Programme haben unterschiedliche Aufgaben.
 
+## ROS2-Kommunikation isolieren
+
+Auf dem Simulations-PC in jedem beteiligten Terminal nach dem Laden der ROS2-Umgebung ausführen. Domain 42 ist ein Beispiel und darf nicht von realen Robotern verwendet werden.
+
+```bash
+export ROS_DOMAIN_ID=42
+export ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST
+unset ROS_STATIC_PEERS
+unset ROS_LOCALHOST_ONLY
+```
+
+Simulation und alle ROS2-Nodes lokal auf demselben PC starten. Vor Fahrbefehlen mit `ros2 topic list` und `ros2 topic info /cmd_vel -v` prüfen, dass keine realen Roboter verbunden sind. Für reale Tests neue Terminals mit der Laborkonfiguration verwenden.
+
 ## Gazebo starten
 
 Terminal 1

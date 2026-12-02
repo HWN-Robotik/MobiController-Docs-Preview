@@ -17,10 +17,10 @@ nav_order: 7
 
 ## Fahrtest mit Teleop Keyboard
 
-Freien Fahrbereich, Aufsicht und erreichbare Stoppmöglichkeit sicherstellen. Nach erfolgreicher Prüfung der Umrechnung auf `mobi-sigma` in einem SSH-Terminal starten.
+Die geprüfte Umrechnungsnode muss `/teleop_raw` empfangen und die firmwaregerechten Befehle veröffentlichen. Freien Fahrbereich, Aufsicht und erreichbare Stoppmöglichkeit sicherstellen. Nach erfolgreicher Prüfung der Umrechnung auf `mobi-sigma` in einem SSH-Terminal starten.
 
 ```bash
-ros2 run teleop_twist_keyboard teleop_twist_keyboard
+ros2 run teleop_twist_keyboard teleop_twist_keyboard --ros-args -r cmd_vel:=/teleop_raw
 ```
 
 1. Tastenbelegung und Stoppfunktion in der Terminalausgabe prüfen.
@@ -30,7 +30,7 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard
 
 **Erwartet** Der Roboter reagiert kontrolliert und hält zuverlässig an.
 
-Siehe [Teleop Keyboard]({{ '/tutorials/teleop_keyboard.html' | relative_url }}). Die ältere Tutorial-Seite enthält einen RESET-Schritt; diesen erst nach Abgleich mit der aktuellen Firmware übernehmen.
+Siehe [Teleop Keyboard]({{ '/tutorials/teleop_keyboard.html' | relative_url }}). 
 
 ## Nächster Schritt
 

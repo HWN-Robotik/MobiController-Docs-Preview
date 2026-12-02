@@ -11,6 +11,8 @@ Ziel ist die Steuerung über ein Gamepad. Prüfe zunächst die Eingaben und Gesc
 
 ## Xbox-Gamepad und Treiber
 
+Zunächst USB oder Bluetooth mit dem vorhandenen Linux-Treiber testen. Die folgenden xone-Schritte sind historische Hinweise, keine bestätigte Jazzy-Installationsanleitung. Kernelmodule nur nach Freigabe durch die Laborbetreuung installieren.
+
 {: .note}
 Schritte zum testen des Gamepads sind [hier](#testen-des-gamepads) zu finden.
 
@@ -287,6 +289,8 @@ Joy Tester ermöglicht es den `/joy` Topic grafisch anzuzeigen. Damit lässt sic
 
 ## Geschwindigkeitsbefehle erzeugen
 
+Nur in einer isolierten Test-Domain ohne reale Roboter starten. In allen beteiligten Terminals `export ROS_DOMAIN_ID=42`, `export ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST`, `unset ROS_STATIC_PEERS` und `unset ROS_LOCALHOST_ONLY` ausführen. Prüfe die tatsächliche Topic-Zuordnung und die Werte vor einer Verbindung mit der Motorsteuerung. Launch-Argumente mit `ros2 launch teleop_twist_joy teleop-launch.py --show-args` prüfen.
+
 {: .source}
 <https://github.com/ros2/teleop_twist_joy>
 
@@ -298,7 +302,7 @@ Folgend wird erklärt wie dies erreicht werden kann.
 Um das [ROS Package](https://github.com/ros2/teleop_twist_joy){:target="_blank" rel="noopener noreferrer"} zu installieren, muss folgender Befehl ausgeführt werden.
 
 ```bash
-sudo apt install ros-$ROS_DISTRO-teleop-twist-joy
+sudo apt install ros-jazzy-joy ros-jazzy-teleop-twist-joy
 ```
 
 ### Starten der Node
@@ -306,7 +310,7 @@ sudo apt install ros-$ROS_DISTRO-teleop-twist-joy
 Die *Node* kann mit folgendem Befehl gestartet werden.
 
 ```bash
-ros2 launch teleop_twist_joy teleop-launch.py joy_config:='xbox'
+ros2 launch teleop_twist_joy teleop-launch.py joy_config:=xbox
 ```
 
 ### Konfigurieren
@@ -344,7 +348,7 @@ teleop_node:
 Nun kann die *Node* mit folgendem Befehl mit der obigen Config gestartet werden.
 
 ```bash
-ros2 launch teleop_twist_joy teleop-launch.py config_filepath:='~/<ros_ws_name>/src/<node_name>/config/joystick.yaml'
+ros2 launch teleop_twist_joy teleop-launch.py config_filepath:="$HOME/ros2_ws/src/mein_package/config/joystick.yaml"
 ```
 
 Es empfiehlt sich die `teleop_twist_joy` gemeinsam mit der `joy_node` mit einem *Launchfile* zu starten.

@@ -16,43 +16,27 @@ nav_order: 5
 
 ---
 
-## Einleitung
+## Voraussetzungen
 
-Hier wird erklärt wie der Mobi mit der Tastatur gesteuert werden kann.
+[Erste Schritte]({{ '/setup/setup.html' | relative_url }}) und [Funktionstest]({{ '/tutorials/funktionstest_mobi.html' | relative_url }}) abschließen. Beispielgerät `mobi-sigma`.
 
-## Anleitung
+## Durchführung
 
-1. Mit dem Mobi über SSH verbinden
+Der micro-ROS Agent startet automatisch. Prüfe ihn gemäß [ROS2-Kommunikation prüfen]({{ '/setup/kommunikation_pruefen.html' | relative_url }}). Kein routinemäßiger RESET.
 
-   {: .note}
-   Mehr dazu in der Anleitung [Verwenden des Prebuild Images]({{ '/setup/mobi/image_verwenden.html' | relative_url }})
+Auf dem Entwicklungs-PC:
 
-   ```bash
-   ssh mobi-xx
-   ```
+```bash
+sudo apt install ros-jazzy-teleop-twist-keyboard
+source /opt/ros/jazzy/setup.bash
+ros2 run teleop_twist_keyboard teleop_twist_keyboard --ros-args -r cmd_vel:=/teleop_raw
+```
 
-2. MicroROS Agent starten
+In einem zweiten Terminal derselben ROS-Domain `ros2 topic echo /teleop_raw` ausführen. Die Werte beim Betätigen der Tasten und beim Stoppen prüfen. `/teleop_raw` darf nicht direkt mit der Motorsteuerung verbunden sein.
 
-   {: .note}
-   Mehr dazu in der Anleitung [MicroROS Agent]({{ '/ros2/micro_ros_agent.html' | relative_url }}#microros-agent-starten)
+## Aufgabe
 
-   ```bash
-   cd ~/ros2_ws
-   source install/setup.bash
-   ros2 run micro_ros_agent micro_ros_agent serial --dev /dev/stm32usb
-   ```
-
-3. Den `RESET` Button (roter Knopf) des Mobis drücken
-
-   Dies ist leider nötig, da der MicroROS Agent erwartet, dass der STM32 angeschlossen wird, nachdem der Agent gestartet ist.
-
-4. Ein zweites Terminal Tab oder Fenster öffnen und in diesem über SSH auf den Mobi verbinden
-
-5. Die `teleop_keyboard` Node starten
-
-   ```bash
-   ros2 run teleop_twist_keyboard teleop_twist_keyboard
-   ```
+Entwickle die Einheitenumrechnung von m/s und rad/s in die laut Firmware erwarteten mm/s und mrad/s. Prüfe die gesamte Steuerkette ohne Bewegung. Erst nach erfolgreicher Prüfung und unter Aufsicht den [Fahrtest]({{ '/setup/teleop_test.html' | relative_url }}) durchführen.
 
 ## Nächster Schritt
 

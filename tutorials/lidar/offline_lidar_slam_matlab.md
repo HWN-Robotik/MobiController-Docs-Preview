@@ -20,12 +20,14 @@ nav_order: 14
 
 - `Matlab` Installation mit `ROS Toolbox` und `Navigation Toolbox`
 
+**Kompatibilität** Das historische ROS-Bag und Skript müssen mit der eingesetzten MATLAB-Version und ROS Toolbox geprüft werden.
+
 ## Umsetzung
 
 Um mittels Matlab einen offline LiDAR Slam zu implementieren, wird ein ROS-Bag eines LiDAR Scans benötigt.
-Ein Beispiel ROS-Bag kann [hier](https://github.com/FHWN-Robotik/MobiController-Docs/blob/main/assets/ros/rosbag2){:target="_blank" rel="noopener noreferrer"} heruntergeladen werden.
+Ein Beispiel ROS-Bag kann [hier](https://github.com/HWN-Robotik/MobiController-Docs-Preview/tree/main/assets/ros/rosbag2){:target="_blank" rel="noopener noreferrer"} heruntergeladen werden.
 
-Anschließend kann das [Matlab Script](https://github.com/FHWN-Robotik/MobiController-Docs/blob/main/assets/code/matlab/lidar_offline.m){:target="_blank" rel="noopener noreferrer"} heruntergeladen werden.
+Anschließend kann das [Matlab Script]({{ '/assets/code/matlab/lidar_offline.m' | relative_url }}) heruntergeladen werden.
 Dieses sollte im gleichen Ordner liegen, wie das ROS-Bag. Alternativ kann auch der Dateipfad im Script angepasst werden.
 Ohne Anpassung des Dateipfades sollte die Ordnerstruktur wie folgt aussehen:
 

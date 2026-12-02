@@ -15,7 +15,6 @@ nav_order: 8
 {:toc}
 
 ---
-# USB Webcam
 
 ## V4L2 Camera installieren
 
@@ -33,9 +32,15 @@ sudo apt install ros-jazzy-v4l2-camera
 
 ## Kamera starten
 
+Auf dem Rechner mit angeschlossener Kamera `ls /dev/video*` ausführen. ROS2 Jazzy aktivieren.
+
 ```bash
 ros2 run v4l2_camera v4l2_camera_node
 ```
+
+## Funktionsprüfung
+
+`ros2 topic list -t` ausführen und das Bildtopic in RViz2 als Image anzeigen. Gerätepfad und Zugriffsrechte bei Fehlern prüfen.
 
 ## Nächster Schritt
 

@@ -29,27 +29,15 @@ Um mittels Matlab einen online LiDAR Slam zu implementieren werden zwei ROS Node
 
 Die LiDAR Node muss auf dem Mobi oder einem anderen Computer mit angeschlossenen LiDAR gestartet werden.
 
-Dazu muss zuerst das folgende Repository in den `src` Ordner eines `ROS Workspaces` gecloned werden.
+Den LiDAR gemäß [T7 – LiDAR einrichten]({{ '/tutorials/lidar/lidar_package.html' | relative_url }}) starten. Kein zweiter Treiber für dasselbe Gerät.
 
-```bash
-git clone https://github.com/allenh1/rplidar_ros.git
-```
+`ros2 topic echo /scan --once --qos-reliability best_effort` zur Prüfung verwenden.
 
-Danach muss der Workspace gebuilded werden. Dazu muss folgender Befehl ausgeführt werden.
+**Kompatibilität** MATLAB-Version und ROS Toolbox müssen ROS2 Jazzy unterstützen. Das vorhandene Skript wurde noch nicht mit Jazzy getestet. ROS-Domain und Discovery müssen mit dem LiDAR übereinstimmen.
 
-```bash
-colcon build --symlink-install
-```
+## MATLAB-Skript
 
-Anschließend kann die LiDAR Node mit folgendem Befehl gestartet werden.
-
-```bash
-ros2 launch rplidar_ros rplidar.launch.py
-```
-
-## Matlab Node
-
-Seitens Matlab muss das [Matlab Script](https://github.com/Flo2410/MobiController-Docs/blob/main/assets/code/matlab/lidar_online.m){:target="_blank" rel="noopener noreferrer"} heruntergeladen und ausgeführt werden.
+Seitens Matlab muss das [Matlab Script]({{ '/assets/code/matlab/lidar_online.m' | relative_url }}) heruntergeladen und ausgeführt werden.
 Nun erscheinen zwei Fenster. Die `Figure 1` zeigt den online Slam. Die `Waitbar` mit dem Titel `Running SLAM` erlaubt es, mit dem Drücken des `Cancel` Knopfs, das Programm zu beenden.
 
 ![Figure 1 - online SLAM]({{ '/assets/imgs/lidar/matlab_slam_figure.png' | relative_url }} "Figure 1")

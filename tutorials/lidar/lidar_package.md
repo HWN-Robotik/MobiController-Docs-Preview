@@ -16,7 +16,7 @@ nav_order: 7
 
 ---
 
-# Slamtec LiDAR A2M8
+## Slamtec LiDAR A2M8
 
 {: .note }
 **Hinweis:** Wird nur auf dem Mobi benötigt.
@@ -48,6 +48,8 @@ cd ~/ros2_ws
 Package bauen:
 
 ```bash
+source /opt/ros/jazzy/setup.bash
+rosdep install --from-paths src --ignore-src -r -y
 colcon build --packages-select sllidar_ros2
 ```
 
@@ -79,6 +81,8 @@ ros2 pkg executables sllidar_ros2
 
 ## LiDAR starten
 
+Gerätepfad und Baudrate anhand des tatsächlichen Modells prüfen. Die folgenden Werte sind ein Beispiel; insbesondere die Baudrate des A2M8 muss bestätigt werden.
+
 Für einen LiDAR auf `/dev/ttyUSB0` mit einer Baudrate von `115200`:
 
 ```bash
@@ -86,6 +90,10 @@ ros2 run sllidar_ros2 sllidar_node --ros-args \
   -p serial_port:=/dev/ttyUSB0 \
   -p serial_baudrate:=115200
 ```
+
+## Funktionsprüfung
+
+`ros2 topic echo /scan --once --qos-reliability best_effort` ausführen. Der Treiberbuild und die Gerätekonfiguration sind unter Jazzy noch praktisch zu prüfen.
 
 ## Nächster Schritt
 

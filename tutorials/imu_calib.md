@@ -22,6 +22,8 @@ Die IMU muss kalibriert werden, um voll funktionsfähig zu sein.
 
 ## Kalibrierung
 
+Auf dem Entwicklungs-PC nach erfolgreichem Funktionstest `ros2 service list -t` ausführen. Die dokumentierten Services und ihre Typen mit der aktuellen Firmware abgleichen. Kalibrierung nur bei gesichertem Roboter durchführen.
+
 Eine Kalibrierungs-Anleitung kann auf [YouTube](https://www.youtube.com/watch?v=Bw0WuAyGsnY){:target="_blank" rel="noopener noreferrer"} gefunden werden.
 
 Der Kalibrierungsstatus kann mit [/imu_get_calib_status]({{ '/firmware/interfaces.html' | relative_url }}#imu_get_calib_status) abgefragt werden.

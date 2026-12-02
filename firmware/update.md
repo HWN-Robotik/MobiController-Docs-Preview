@@ -22,7 +22,7 @@ nav_order: 2
 
 Um die Firmware des STM32 des Hardware Controllers zu aktualisieren kann der [MobiController-Firmware-Updater](https://github.com/FHWN-Robotik/MobiController-Firmware-Updater){:target="_blank" rel="noopener noreferrer"} verwendet werden.
 Auf dieser Seite wird die Verwendung des *Updaters* erklärt.
-Die Installation ist [hier]({{ '/setup/mobi/image_erstellen.html' | relative_url }}#firmware-updater) zu finden.
+Die Installation ist [hier]({{ '/setup/mobi-image/image_erstellen.html' | relative_url }}#firmware-updater) zu finden.
 
 ## Automatisches Update
 

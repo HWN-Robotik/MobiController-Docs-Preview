@@ -9,7 +9,7 @@ nav_order: 11
 
 ## Simulation vorbereiten
 
-Voraussetzung ist die [installierte Mobi-Simulation]({{ '/mobi_virtuell/installation.html' | relative_url }}). Verwende eine separate ROS-Domain ohne reale Roboter. Setze in jedem Terminal dieselben Variablen:
+Voraussetzung ist die [installierte Mobi-Simulation]({{ '/mobi_virtuell/installation.html' | relative_url }}). Verwende eine separate ROS-Domain ohne reale Roboter. Domain 42 ist ein Beispiel. Alle Simulations-Nodes laufen lokal auf demselben PC. Vor Fahrbefehlen die Teilnehmer mit `ros2 topic info /cmd_vel -v` prüfen. Setze in jedem Terminal dieselben Variablen:
 
 ```bash
 source /opt/ros/jazzy/setup.bash
@@ -17,6 +17,7 @@ source ~/ros2_ws/install/setup.bash
 export ROS_DOMAIN_ID=42
 export ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST
 unset ROS_STATIC_PEERS
+unset ROS_LOCALHOST_ONLY
 ```
 
 ## Gazebo starten

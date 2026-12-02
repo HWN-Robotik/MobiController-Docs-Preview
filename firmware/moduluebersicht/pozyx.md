@@ -21,7 +21,7 @@ Die Kommunikation mit dem Pozyx-Tag erfolgt über *I²C* mit der Adresse `0x4B (
 Der Treiber basiert auf der [offiziellen Arduino Libraray](https://github.com/pozyxLabs/Pozyx-Arduino-library){:target="_blank" rel="noopener noreferrer"}, implementiert jedoch lediglich die benötigten funktionen.
 
 {: .note}
-Um den Pozyx-Tag verwenden zu können, muss dieser mittels des [Power-Managers]({{ '/firmware/overview/power_manager.html' | relative_url }}) eingeschaltet werden.
+Um den Pozyx-Tag verwenden zu können, muss dieser mittels des [Power-Managers]({{ '/firmware/moduluebersicht/power_manager.html' | relative_url }}) eingeschaltet werden.
 
 ## Funktionsweise
 
