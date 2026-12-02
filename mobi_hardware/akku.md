@@ -37,4 +37,4 @@ Nur ein für diesen Li-Ion-Akkupack geeignetes Ladegerät verwenden. Den Akku ni
 
 ## Nächster Schritt
 
-[Hardware-Übersicht]({{ '/mobi_hardware/mobi_hardware.html' | relative_url }})
+[e) Fahrwerke]({{ '/mobi_hardware/fahrwerke.html' | relative_url }})

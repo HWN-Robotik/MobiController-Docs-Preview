@@ -7,7 +7,7 @@ nav_order: 3
 
 # Antriebskinematik
 
-Die vier realen Mobi-Varianten besitzen Ketten, vier ungelenkte Räder, vier Omniwheels oder drei Omniwheels. Der klassische Differentialantrieb dient als zusätzliches Referenzmodell.
+Die Antriebskinematik beschreibt den Zusammenhang zwischen Radbewegungen und Roboterbewegung. Der klassische Differentialantrieb dient als theoretisches Referenzmodell. Die tatsächlich vorhandenen Plattformen und ihre Herstellerdaten sind unter [e) Fahrwerke]({{ '/mobi_hardware/fahrwerke.html' | relative_url }}) dokumentiert.
 
 ## Koordinaten und Größen
 
@@ -92,11 +92,25 @@ Die inverse Kinematik verwendet $$A$$; die Vorwärtskinematik verwendet die Pseu
 
 ### Vier Omniwheels
 
-Vier Radgleichungen ergeben eine Matrix mit vier Zeilen und drei Spalten. Bei Rang 3 kann die Bewegung über eine Ausgleichsrechnung bestimmt werden. Abweichungen zwischen gemessenen und rekonstruierten Radgeschwindigkeiten können auf Schlupf oder Modellfehler hinweisen.
+Vor Anwendung der folgenden Matrix sind Rollenwinkel und aktive Rollrichtungen zu prüfen; die Formel gilt für klassische Omniwheels mit quer frei rollenden Rollen. Vier Radgleichungen ergeben eine Matrix mit vier Zeilen und drei Spalten. Bei Rang 3 kann die Bewegung über eine Ausgleichsrechnung bestimmt werden. Abweichungen zwischen gemessenen und rekonstruierten Radgeschwindigkeiten können auf Schlupf oder Modellfehler hinweisen.
 
 ### Drei Omniwheels
 
-Drei Radgleichungen ergeben eine quadratische Matrix. Bei Rang 3 gilt $$\mathbf{v}=A^{-1}\mathbf{u}$$. Eine symmetrische Anordnung mit 120° Abstand ist ein typisches Beispiel, jedoch keine bestätigte Geometrie unseres Mobi.
+Drei Radgleichungen ergeben eine quadratische Matrix. Bei Rang 3 gilt $$\mathbf{v}=A^{-1}\mathbf{u}$$. Eine symmetrische Anordnung mit 120° Abstand ist ein typisches Beispiel, jedoch keine bestätigte Geometrie einer konkreten Plattform.
+
+## Omniwheels und Mecanum-Räder
+
+Bei klassischen Omniwheels stehen die Rollenachsen quer zur Hauptachse des Rades. Bei Mecanum-Rädern sind sie typischerweise um 45° geneigt. Die kinematische Matrix muss die tatsächliche Rollengeometrie berücksichtigen; parallele Radachsen bei Mecanum-Fahrwerken dürfen nicht mit einer klassischen Omniwheel-X-Anordnung gleichgesetzt werden. 
+
+### Vier Mecanum-Räder
+
+Für eine idealisierte rechteckige Plattform mit parallelen Radachsen, Rollenwinkel 45° und X-Rollenanordnung seien $$a$$ und $$b$$ die halbe Radstandslänge bzw. halbe Spurweite. Die Radreihenfolge ist vorne links, vorne rechts, hinten links, hinten rechts. Positive Raddrehung entspricht Vorwärtsfahrt.
+
+$$
+\mathbf{u}=\begin{pmatrix}1&-1&-(a+b)\\1&1&a+b\\1&1&-(a+b)\\1&-1&a+b\end{pmatrix}\mathbf{v}
+$$
+
+Die inverse Kinematik liefert die linearen Radgeschwindigkeiten; durch Division durch den jeweiligen Radradius erhält man die Winkelgeschwindigkeiten. Die Vorwärtskinematik verwendet die Pseudoinverse der Matrix. Bei anderer Rollenanordnung sind die Vorzeichen entsprechend anzupassen.
 
 ## Vergleich
 
@@ -107,6 +121,7 @@ Drei Radgleichungen ergeben eine quadratische Matrix. Bei Rang 3 gilt $$\mathbf{
 | Vier ungelenkte Räder | Nein | Skid-Steer |
 | Vier Omniwheels | Bei Rang 3 | Radmatrix 4 × 3 |
 | Drei Omniwheels | Bei Rang 3 | Radmatrix 3 × 3 |
+| Vier Mecanum-Räder | Bei Rang 3 | Radmatrix 4 × 3 |
 
 ## Modellspezifische Parameter
 

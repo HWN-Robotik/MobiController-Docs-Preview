@@ -8,6 +8,6 @@ has_children: true
 
 # Hardware
 
-Die Komponenten des realen Mobi sind in vier Gruppen gegliedert.
+Die Komponenten des realen Mobi sind in fünf Gruppen gegliedert.
 
 Die Unterseiten enthalten die dokumentierten Komponenten und technischen Angaben.  Die Ausstattung kann je nach Mobi-Version abweichen.
