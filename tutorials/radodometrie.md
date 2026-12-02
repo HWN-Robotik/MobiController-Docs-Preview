@@ -134,7 +134,7 @@ Der letzte Befehl setzt eine aktive TF-Quelle voraus. In RViz2 kann die Odometri
 
 Erst nach erfolgreichem rechnerischem Test und Freigabe im Labor. Verwende ein neues Terminal mit der realen ROS2-Konfiguration aus Erste Schritte, nicht die Simulationsdomain. Prüfe den Zielroboter und die Publisher vor dem Start. Die Odometrie-Node sendet keine Fahrbefehle.
 
-Fahrbewegungen nur mit geprüfter Einheitenumrechnung aus T5, freiem Fahrbereich, niedriger Geschwindigkeit und verfügbarer Stoppmöglichkeit durchführen. Miss eine gerade Strecke, eine Drehung und eine geschlossene Fahrstrecke; bei holonomen Antrieben zusätzlich eine Seitwärtsstrecke. Vergleiche die Odometrie mit unabhängigen Messungen, optional mit ArUco nach T11. Dokumentiere Abweichungen vor und nach Kalibrierung.
+Fahrbewegungen nur mit geprüfter Einheitenumrechnung aus T5, freiem Fahrbereich, niedriger Geschwindigkeit und verfügbarer Stoppmöglichkeit durchführen. Miss eine gerade Strecke, eine Drehung und eine geschlossene Fahrstrecke; bei holonomen Antrieben zusätzlich eine Seitwärtsstrecke. Vergleiche die Odometrie mit unabhängigen Messungen, optional mit ArUco nach T12. Dokumentiere Abweichungen vor und nach Kalibrierung.
 
 ## Abgabe
 
@@ -148,4 +148,4 @@ Die konkrete Implementierung und Kalibrierung sind Teil der Aufgabe. Ein realer 
 
 ## Nächster Schritt
 
-[T11 – Positionsbestimmung mit ArUco]({{ '/tutorials/aruco_position.html' | relative_url }})
+[T11 – Sensorfusion mit EKF]({{ '/tutorials/sensorfusion_ekf.html' | relative_url }})

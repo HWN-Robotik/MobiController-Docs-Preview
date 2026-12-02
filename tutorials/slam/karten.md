@@ -1,11 +1,11 @@
 ---
 layout: default
-title: T14 – Karten speichern und laden
+title: T15 – Karten speichern und laden
 parent: Tutorials
-nav_order: 14
+nav_order: 15
 ---
 
-# T14 – Karten speichern und laden
+# T15 – Karten speichern und laden
 
 **Themenbereich:** Simulation, Kartierung und SLAM
 
@@ -57,4 +57,4 @@ Für die Fortsetzung einer SLAM-Sitzung wird zusätzlich der serialisierte Pose-
 
 ## Nächster Schritt
 
-[T15 – SLAM mit realem Mobi]({{ '/tutorials/slam/real.html' | relative_url }})
+[T16 – SLAM mit realem Mobi]({{ '/tutorials/slam/real.html' | relative_url }})

@@ -38,7 +38,7 @@ Für Simulation auf demselben Rechner verwende Domain 42 und lokale Discovery wi
 
 ## Funktionstest
 
-Führe zunächst den Nachrichtenaustausch ohne Roboter aus, siehe [T20 – MATLAB und ROS2]({{ '/tutorials/matlab_ros2.html' | relative_url }}).
+Führe zunächst den Nachrichtenaustausch ohne Roboter aus, siehe [T18 – MATLAB und ROS2]({{ '/tutorials/matlab_ros2.html' | relative_url }}).
 
 ## Referenzen
 

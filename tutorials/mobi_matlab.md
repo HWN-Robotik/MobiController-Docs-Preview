@@ -1,11 +1,11 @@
 ---
 layout: default
-title: T21 – Mobi mit MATLAB
+title: T19 – Mobi mit MATLAB
 parent: Tutorials
-nav_order: 21
+nav_order: 19
 ---
 
-# T21 – Mobi mit MATLAB
+# T19 – Mobi mit MATLAB
 
 **Themenbereich:** MATLAB und ROS2
 
@@ -15,7 +15,7 @@ Sensordaten von Mobi empfangen, visualisieren und speichern. Fahrbefehle zunäch
 
 ## Voraussetzungen
 
-[T20 – MATLAB und ROS2]({{ '/tutorials/matlab_ros2.html' | relative_url }}) und [T4 – Funktionstest am realen Mobi]({{ '/tutorials/funktionstest_mobi.html' | relative_url }}). Für mobi-sigma gilt die geprüfte Labor-Discovery; für Simulation auf demselben Rechner Domain 42. Nur eine Umgebung gleichzeitig verwenden.
+[T18 – MATLAB und ROS2]({{ '/tutorials/matlab_ros2.html' | relative_url }}) und [T4 – Funktionstest am realen Mobi]({{ '/tutorials/funktionstest_mobi.html' | relative_url }}). Für mobi-sigma gilt die geprüfte Labor-Discovery; für Simulation auf demselben Rechner Domain 42. Nur eine Umgebung gleichzeitig verwenden.
 
 ## Schnittstellen prüfen
 
@@ -71,4 +71,4 @@ MATLAB-Skript, CSV-Datei, Diagramme, dokumentierte Nachrichtentypen und QoS sowi
 
 ## Nächster Schritt
 
-[T22 – Tastatursteuerung mit MATLAB]({{ '/tutorials/matlab_teleop.html' | relative_url }})
+[T20 – Tastatursteuerung mit MATLAB]({{ '/tutorials/matlab_teleop.html' | relative_url }})

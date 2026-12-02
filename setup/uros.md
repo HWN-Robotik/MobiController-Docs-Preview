@@ -8,6 +8,8 @@ nav_order: 3
 ---
 # Aufgabenstellung: Status-LED mit ROS 2 steuern
 
+**Versionshinweis** Diese Seite enthält ältere ROS2-Konfigurationen. Die Kompatibilität mit Jazzy ist nicht bestätigt. Für die aktuelle Inbetriebnahme siehe [Erste Schritte]({{ '/setup/setup.html' | relative_url }}).
+
 Ziel ist es, mit Hilfe von ROS 2 und dem µROS Agent einen einfachen Kommunikationsfluss zwischen einem Publisher und einem Subscriber aufzubauen:
 
 - Die **blaue Taste B1** auf dem **Nucleo-L452RE-P Board** dient als **Publisher**.

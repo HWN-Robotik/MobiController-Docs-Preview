@@ -1,11 +1,11 @@
 ---
 layout: default
-title: T12 – Mobi im virtuellen Robotiklabor
+title: T13 – Mobi im virtuellen Robotiklabor
 parent: Tutorials
-nav_order: 12
+nav_order: 13
 ---
 
-# T12 – Mobi im virtuellen Robotiklabor
+# T13 – Mobi im virtuellen Robotiklabor
 
 **Themenbereich:** Simulation, Kartierung und SLAM
 
@@ -128,4 +128,4 @@ Vergleiche sie mit `maps/robotiklabor.yaml` und der zugehörigen Referenzkarte a
 
 ## Nächster Schritt
 
-[T13 – SLAM mit virtuellem Mobi]({{ '/tutorials/slam/virtuell.html' | relative_url }})
+[T14 – SLAM mit virtuellem Mobi]({{ '/tutorials/slam/virtuell.html' | relative_url }})

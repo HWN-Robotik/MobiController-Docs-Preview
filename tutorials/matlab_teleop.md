@@ -1,11 +1,11 @@
 ---
 layout: default
-title: T22 – Tastatursteuerung mit MATLAB
+title: T20 – Tastatursteuerung mit MATLAB
 parent: Tutorials
-nav_order: 22
+nav_order: 20
 ---
 
-# T22 – Tastatursteuerung mit MATLAB
+# T20 – Tastatursteuerung mit MATLAB
 
 **Themenbereich:** MATLAB und ROS2
 
@@ -16,7 +16,7 @@ Eine eigene MATLAB-Anwendung entwickeln, die den realen Mobi über Tastatureinga
 ## Voraussetzungen
 
 - [MATLAB einrichten]({{ '/ros2/matlab.html' | relative_url }}) und ROS Toolbox.
-- [T20 – MATLAB und ROS2]({{ '/tutorials/matlab_ros2.html' | relative_url }}) und [T21 – Mobi mit MATLAB]({{ '/tutorials/mobi_matlab.html' | relative_url }}).
+- [T18 – MATLAB und ROS2]({{ '/tutorials/matlab_ros2.html' | relative_url }}) und [T19 – Mobi mit MATLAB]({{ '/tutorials/mobi_matlab.html' | relative_url }}).
 - Erfolgreicher [Funktionstest am realen Mobi]({{ '/tutorials/funktionstest_mobi.html' | relative_url }}).
 - Geprüfte Einheitenumrechnung aus [T5 – Tastatursteuerung mit Teleop]({{ '/tutorials/teleop_keyboard.html' | relative_url }}).
 
@@ -90,4 +90,4 @@ MATLAB-Skript, Tastenbelegung, dokumentierte Einheitenumrechnung, Geschwindigkei
 
 ## Nächster Schritt
 
-[Tutorials]({{ '/tutorials/tutorials.html' | relative_url }})
+[T21 – Offline-LiDAR-SLAM mit MATLAB]({{ '/tutorials/lidar/offline_lidar_slam_matlab.html' | relative_url }})

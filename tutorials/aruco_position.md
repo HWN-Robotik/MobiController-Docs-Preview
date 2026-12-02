@@ -1,11 +1,11 @@
 ---
 layout: default
-title: T11 – Positionsbestimmung mit ArUco
+title: T12 – Positionsbestimmung mit ArUco
 parent: Tutorials
-nav_order: 11
+nav_order: 12
 ---
 
-# T11 – Positionsbestimmung mit ArUco
+# T12 – Positionsbestimmung mit ArUco
 
 **Themenbereich:** Kinematik und Positionsbestimmung
 
@@ -65,4 +65,4 @@ Python-Code, Kalibrierdaten, Skizze des Labor-Frames, Messwerttabelle und Fehler
 
 ## Nächster Schritt
 
-[T12 – Mobi im virtuellen Robotiklabor]({{ '/tutorials/mobi_im_robotiklabor.html' | relative_url }})
+[T13 – Mobi im virtuellen Robotiklabor]({{ '/tutorials/mobi_im_robotiklabor.html' | relative_url }})

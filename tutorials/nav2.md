@@ -1,11 +1,11 @@
 ---
 layout: default
-title: T18 – Autonome Navigation mit Nav2
+title: T17 – Autonome Navigation mit Nav2
 parent: Tutorials
-nav_order: 18
+nav_order: 17
 ---
 
-# T18 – Autonome Navigation mit Nav2
+# T17 – Autonome Navigation mit Nav2
 
 **Themenbereich:** Autonome Navigation
 
@@ -16,8 +16,8 @@ Den virtuellen Mobi im Robotiklabor auf einer gespeicherten Karte lokalisieren u
 ## Voraussetzungen
 
 - [Nav2 installieren]({{ '/ros2/nav2.html' | relative_url }})
-- [T12 – Mobi im virtuellen Robotiklabor]({{ '/tutorials/mobi_im_robotiklabor.html' | relative_url }})
-- [T14 – Karten speichern und laden]({{ '/tutorials/slam/karten.html' | relative_url }})
+- [T13 – Mobi im virtuellen Robotiklabor]({{ '/tutorials/mobi_im_robotiklabor.html' | relative_url }})
+- [T15 – Karten speichern und laden]({{ '/tutorials/slam/karten.html' | relative_url }})
 
 ## Simulation vorbereiten
 
@@ -32,7 +32,7 @@ unset ROS_STATIC_PEERS
 unset ROS_LOCALHOST_ONLY
 ```
 
-Domain 42 ausschließlich für lokale Simulation verwenden. Starte die in T12 entwickelte Integration. Prüfe `/clock`, `/scan`, `/odom`, `odom -> base_link` und den tatsächlichen LiDAR-Frame. Beende SLAM Toolbox vor AMCL, damit nicht zwei Nodes `map -> odom` veröffentlichen.
+Domain 42 ausschließlich für lokale Simulation verwenden. Starte die in T13 entwickelte Integration. Prüfe `/clock`, `/scan`, `/odom`, `odom -> base_link` und den tatsächlichen LiDAR-Frame. Beende SLAM Toolbox vor AMCL, damit nicht zwei Nodes `map -> odom` veröffentlichen.
 
 ```bash
 ros2 topic echo /clock --once
@@ -104,4 +104,4 @@ Eigene YAML-Konfiguration, verwendete Karte, RViz2-Screenshot mit Pfad, dokument
 
 ## Nächster Schritt
 
-[T19 – Sensorfusion mit EKF]({{ '/tutorials/sensorfusion_ekf.html' | relative_url }})
+[T18 – MATLAB und ROS2]({{ '/tutorials/matlab_ros2.html' | relative_url }})

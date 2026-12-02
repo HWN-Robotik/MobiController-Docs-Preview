@@ -7,6 +7,8 @@ has_children: false
 
 # ROS 2 Netzwerk / Discovery
 
+**Versionshinweis** Diese Seite enthält ältere ROS2-Konfigurationen. Die Kompatibilität mit Jazzy ist nicht bestätigt. Für die aktuelle Inbetriebnahme siehe [Erste Schritte]({{ '/setup/setup.html' | relative_url }}).
+
 {: .no_toc }
 
 ## Inhalt

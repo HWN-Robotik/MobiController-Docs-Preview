@@ -17,7 +17,7 @@ Voraussetzung ist die abgeschlossene [Nav2-Installation]({{ '/ros2/nav2.html' | 
 
 Nav2 ergänzt Pfadplanung, Hindernisvermeidung und Fahrregelung. Voraussetzungen sind eine konsistente TF-Kette, Odometrie, Sensordaten, Roboterabmessungen und eine geprüfte Schnittstelle für Fahrbefehle.
 
-**Noch zu prüfen** Eine Mobi-spezifische Nav2-Konfiguration ist nicht Bestandteil der vorliegenden Simulation. Die Konfiguration wird in [T16 – Autonome Navigation mit Nav2]({{ '/tutorials/nav2.html' | relative_url }}) als Entwicklungsaufgabe erarbeitet.
+**Noch zu prüfen** Eine Mobi-spezifische Nav2-Konfiguration ist nicht Bestandteil der vorliegenden Simulation. Die Konfiguration wird in [T17 – Autonome Navigation mit Nav2]({{ '/tutorials/nav2.html' | relative_url }}) als Entwicklungsaufgabe erarbeitet.
 
 <a href="https://docs.nav2.org/" target="_blank" rel="noopener noreferrer">Nav2 – offizielle Dokumentation</a>
 

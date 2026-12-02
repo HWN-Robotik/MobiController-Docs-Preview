@@ -1,11 +1,11 @@
 ---
 layout: default
-title: T13 – SLAM mit virtuellem Mobi
+title: T14 – SLAM mit virtuellem Mobi
 parent: Tutorials
-nav_order: 13
+nav_order: 14
 ---
 
-# T13 – SLAM mit virtuellem Mobi
+# T14 – SLAM mit virtuellem Mobi
 
 **Themenbereich:** Simulation, Kartierung und SLAM
 
@@ -126,4 +126,4 @@ Fahre langsam an den Hindernissen entlang und kehre zum Startbereich zurück. Be
 
 ## Nächster Schritt
 
-[T14 – Karten speichern und laden]({{ '/tutorials/slam/karten.html' | relative_url }})
+[T15 – Karten speichern und laden]({{ '/tutorials/slam/karten.html' | relative_url }})

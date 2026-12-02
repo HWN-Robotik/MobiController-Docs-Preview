@@ -1,13 +1,13 @@
 ---
 layout: default
-title: T16 – Offline-LiDAR-SLAM mit MATLAB
+title: T21 – Offline-LiDAR-SLAM mit MATLAB
 parent: Tutorials
-nav_order: 16
+nav_order: 21
 ---
 
-# T16 – Offline-LiDAR-SLAM mit MATLAB
+# T21 – Offline-LiDAR-SLAM mit MATLAB
 
-**Themenbereich:** Simulation, Kartierung und SLAM
+**Themenbereich:** MATLAB und ROS2
 {: .no_toc }
 
 ## Inhalt
@@ -20,7 +20,7 @@ nav_order: 16
 
 ## Voraussetzungen
 
-[MATLAB einrichten]({{ '/ros2/matlab.html' | relative_url }}) und [T20 – MATLAB und ROS2]({{ '/tutorials/matlab_ros2.html' | relative_url }}).
+[MATLAB einrichten]({{ '/ros2/matlab.html' | relative_url }}) und [T18 – MATLAB und ROS2]({{ '/tutorials/matlab_ros2.html' | relative_url }}).
 
 - `Matlab` Installation mit `ROS Toolbox` und `Navigation Toolbox`
 
@@ -55,4 +55,4 @@ Nachdem alle Anpassungen wie gewünscht erfolgt sind, kann das Script ausgeführ
 
 ## Nächster Schritt
 
-[T17 – Online-LiDAR-SLAM mit MATLAB]({{ '/tutorials/lidar/online_lidar_slam_matlab.html' | relative_url }})
+[T22 – Online-LiDAR-SLAM mit MATLAB]({{ '/tutorials/lidar/online_lidar_slam_matlab.html' | relative_url }})

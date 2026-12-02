@@ -1,11 +1,11 @@
 ---
 layout: default
-title: T19 – Sensorfusion mit EKF
+title: T11 – Sensorfusion mit EKF
 parent: Tutorials
-nav_order: 19
+nav_order: 11
 ---
 
-# T19 – Sensorfusion mit EKF
+# T11 – Sensorfusion mit EKF
 
 **Themenbereich:** Kinematik und Positionsbestimmung
 
@@ -18,7 +18,7 @@ Kombiniere Radodometrie und IMU mit einem Extended Kalman Filter (EKF). Untersuc
 - ROS2 Jazzy und [Workspace]({{ '/ros2/workspace.html' | relative_url }})
 - [T10 – Kinematik und Radodometrie]({{ '/tutorials/radodometrie.html' | relative_url }})
 - [Sensorfusion]({{ '/slam/sensorfusion.html' | relative_url }}) und [Koordinatensysteme und TF]({{ '/slam/tf.html' | relative_url }})
-- Optional [T11 – Positionsbestimmung mit ArUco]({{ '/tutorials/aruco_position.html' | relative_url }}) für unabhängige Referenzmessungen
+- Optional [T12 – Positionsbestimmung mit ArUco]({{ '/tutorials/aruco_position.html' | relative_url }}) für unabhängige Referenzmessungen
 
 ## 1. Entwicklungsumgebung vorbereiten
 
@@ -149,7 +149,7 @@ ros2 bag record /wheel/odom /imu /odometry/filtered /tf /tf_static
 
 ## 7. Genauigkeit bewerten
 
-Verwende unabhängige Referenzmessungen, beispielsweise ArUco nach T11. Transformiere Referenz und Odometrie in einen gemeinsamen Frame und ordne die Zeitstempel zu. Vergleiche Positions-RMSE, Winkelfehler (mit Winkelumbruch) und Rückkehrfehler. ArUco dient hier nur als Referenz, nicht als zusätzlicher EKF-Eingang. Dokumentiere auch Fälle, in denen die Fusion schlechter abschneidet.
+Verwende unabhängige Referenzmessungen, beispielsweise ArUco nach T12. Transformiere Referenz und Odometrie in einen gemeinsamen Frame und ordne die Zeitstempel zu. Vergleiche Positions-RMSE, Winkelfehler (mit Winkelumbruch) und Rückkehrfehler. ArUco dient hier nur als Referenz, nicht als zusätzlicher EKF-Eingang. Dokumentiere auch Fälle, in denen die Fusion schlechter abschneidet.
 
 Reale Fahrtests erst nach Freigabe, geprüfter Einheitenumrechnung aus T5 und sicherem Fahrbereich. Verwende dafür die reale ROS-Konfiguration aus Erste Schritte statt der Simulationsdomain. Der EKF selbst sendet keine Fahrbefehle.
 
@@ -162,4 +162,4 @@ Reale Fahrtests erst nach Freigabe, geprüfter Einheitenumrechnung aus T5 und si
 
 ## Nächster Schritt
 
-[T20 – MATLAB und ROS2]({{ '/tutorials/matlab_ros2.html' | relative_url }})
+[T12 – Positionsbestimmung mit ArUco]({{ '/tutorials/aruco_position.html' | relative_url }})

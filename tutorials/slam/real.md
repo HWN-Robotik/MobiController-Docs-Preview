@@ -1,11 +1,11 @@
 ---
 layout: default
-title: T15 – SLAM mit realem Mobi
+title: T16 – SLAM mit realem Mobi
 parent: Tutorials
-nav_order: 15
+nav_order: 16
 ---
 
-# T15 – SLAM mit realem Mobi
+# T16 – SLAM mit realem Mobi
 
 **Themenbereich:** Simulation, Kartierung und SLAM
 
@@ -35,4 +35,4 @@ Prüfe zusätzlich die Transformation von `base_link` zum tatsächlichen LiDAR-F
 
 ## Nächster Schritt
 
-[T16 – Offline-LiDAR-SLAM mit MATLAB]({{ '/tutorials/lidar/offline_lidar_slam_matlab.html' | relative_url }})
+[T17 – Autonome Navigation mit Nav2]({{ '/tutorials/nav2.html' | relative_url }})
