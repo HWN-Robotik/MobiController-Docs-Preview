@@ -1,12 +1,11 @@
 ---
 layout: default
-title: SLAM mit realem Mobi
-parent: SLAM
-grand_parent: Tutorials
-nav_order: 4
+title: T13 – SLAM mit realem Mobi
+parent: Tutorials
+nav_order: 13
 ---
 
-# SLAM mit realem Mobi
+# T13 – SLAM mit realem Mobi
 
 ## Voraussetzungen
 
@@ -32,7 +31,7 @@ Prüfe zusätzlich die Transformation von `base_link` zum tatsächlichen LiDAR-F
 
 **Noch zu prüfen** Die vollständige Odometrie- und TF-Anbindung des realen Mobi ist nicht bestätigt. Kein Fahrtest ohne geprüfte Steuerung, freien Fahrbereich und sichere Stoppmöglichkeit.
 
+
 ## Nächster Schritt
 
-[Lokalisierung und Navigation]({{ '/tutorials/slam/navigation.html' | relative_url }})
-
+[T14 – Offline-LiDAR-SLAM mit MATLAB]({{ '/tutorials/lidar/offline_lidar_slam_matlab.html' | relative_url }})

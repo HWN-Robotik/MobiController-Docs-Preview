@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Slamtec LiDAR A2M8
-grand_parent: Tutorials
-parent: LiDAR
+title: T7 – LiDAR einrichten
+parent: Tutorials
+nav_order: 7
 ---
 
-# Slamtec LiDAR A2M8
+# T7 – LiDAR einrichten
 {: .no_toc }
 
 ## Inhalt
@@ -86,3 +86,7 @@ ros2 run sllidar_ros2 sllidar_node --ros-args \
   -p serial_port:=/dev/ttyUSB0 \
   -p serial_baudrate:=115200
 ```
+
+## Nächster Schritt
+
+[T8 – USB-Webcam einrichten]({{ '/tutorials/webcam.html' | relative_url }})

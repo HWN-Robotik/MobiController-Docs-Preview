@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Offline-LiDAR-SLAM (MATLAB)
-grand_parent: Tutorials
-parent: LiDAR
+title: T14 – Offline-LiDAR-SLAM mit MATLAB
+parent: Tutorials
+nav_order: 14
 ---
 
-# Offline-LiDAR-SLAM (MATLAB)
+# T14 – Offline-LiDAR-SLAM mit MATLAB
 {: .no_toc }
 
 ## Inhalt
@@ -44,5 +44,9 @@ Nachdem alle Anpassungen wie gewünscht erfolgt sind, kann das Script ausgeführ
 `Figure 1` zeigt die überlagerten LiDAR Scans und den daraus berechneten Pfad.
 `Figure 2` stellt die erstellte Occupancy Map und den zurückgelegten Pfad dar.
 
-![Figure 1 - Pointcloud]({{site.url}}/assets/imgs/lidar/matlab_slam_offline_pointcloud.png "Figure 1")
-![Figure 2 - Occupancy Map]({{site.url}}/assets/imgs/lidar/matlab_slam_offline_occ_map.png "Figure 2")
+![Figure 1 - Pointcloud]({{ '/assets/imgs/lidar/matlab_slam_offline_pointcloud.png' | relative_url }} "Figure 1")
+![Figure 2 - Occupancy Map]({{ '/assets/imgs/lidar/matlab_slam_offline_occ_map.png' | relative_url }} "Figure 2")
+
+## Nächster Schritt
+
+[T15 – Online-LiDAR-SLAM mit MATLAB]({{ '/tutorials/lidar/online_lidar_slam_matlab.html' | relative_url }})

@@ -1,12 +1,11 @@
 ---
 layout: default
-title: Tastatursteuerung mit Teleop
+title: T5 – Tastatursteuerung mit Teleop
 parent: Tutorials
 nav_order: 5
-has_children: false
 ---
 
-# ROS Domain
+# T5 – Tastatursteuerung mit Teleop
 {: .no_toc }
 
 ## Inhalt
@@ -26,7 +25,7 @@ Hier wird erklärt wie der Mobi mit der Tastatur gesteuert werden kann.
 1. Mit dem Mobi über SSH verbinden
 
    {: .note}
-   Mehr dazu in der Anleitung [Verwenden des Prebuild Images]({{site.url}}/setup/mobi/image_verwenden.html)
+   Mehr dazu in der Anleitung [Verwenden des Prebuild Images]({{ '/setup/mobi/image_verwenden.html' | relative_url }})
 
    ```bash
    ssh mobi-xx
@@ -35,7 +34,7 @@ Hier wird erklärt wie der Mobi mit der Tastatur gesteuert werden kann.
 2. MicroROS Agent starten
 
    {: .note}
-   Mehr dazu in der Anleitung [MicroROS Agent]({{site.url}}/ros2/micro_ros_agent.html#microros-agent-starten)
+   Mehr dazu in der Anleitung [MicroROS Agent]({{ '/ros2/micro_ros_agent.html' | relative_url }}#microros-agent-starten)
 
    ```bash
    cd ~/ros2_ws
@@ -54,3 +53,7 @@ Hier wird erklärt wie der Mobi mit der Tastatur gesteuert werden kann.
    ```bash
    ros2 run teleop_twist_keyboard teleop_twist_keyboard
    ```
+
+## Nächster Schritt
+
+[T6 – IMU kalibrieren]({{ '/tutorials/imu_calib.html' | relative_url }})

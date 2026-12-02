@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Mobi im virtuellen Robotiklabor
+title: T10 – Mobi im virtuellen Robotiklabor
 parent: Tutorials
-nav_order: 8
+nav_order: 10
 ---
 
-# Mobi im virtuellen Robotiklabor
+# T10 – Mobi im virtuellen Robotiklabor
 
 Entwickle eine gemeinsame Startkonfiguration für das virtuelle Robotiklabor und den virtuellen Mobi. Die beiden Simulationspackages bleiben unabhängig. Die Integration ist deine Aufgabe.
 
@@ -15,7 +15,7 @@ Entwickle eine gemeinsame Startkonfiguration für das virtuelle Robotiklabor und
 - [ROS2-Workspace]({{ '/ros2/workspace.html' | relative_url }})
 - [Mobi-Simulation]({{ '/mobi_virtuell/installation.html' | relative_url }})
 - [Virtuelles Robotiklabor]({{ '/laborinfrastruktur/robotiklabor.html' | relative_url }})
-- [TF-Grundlagen]({{ '/tutorials/slam/grundlagen.html' | relative_url }})
+- [TF-Grundlagen]({{ '/slam/tf.html' | relative_url }})
 
 ## 1. Workspace vorbereiten
 
@@ -123,6 +123,7 @@ Vergleiche sie mit `maps/robotiklabor.yaml` und der zugehörigen Referenzkarte a
 
 **Prüfstatus** Die gemeinsame Simulation wurde noch nicht praktisch getestet. Dokumentiere Abweichungen von den erwarteten Ergebnissen.
 
+
 ## Nächster Schritt
 
-[SLAM]({{ '/tutorials/slam/slam.html' | relative_url }})
+[T11 – SLAM mit virtuellem Mobi]({{ '/tutorials/slam/virtuell.html' | relative_url }})

@@ -1,12 +1,11 @@
 ---
 layout: default
-title: USB-Webcam
+title: T8 – USB-Webcam einrichten
 parent: Tutorials
-nav_order: 11
-has_children: false
+nav_order: 8
 ---
 
-# USB-Webcam
+# T8 – USB-Webcam einrichten
 {: .no_toc }
 
 ## Inhalt
@@ -38,4 +37,6 @@ sudo apt install ros-jazzy-v4l2-camera
 ros2 run v4l2_camera v4l2_camera_node
 ```
 
+## Nächster Schritt
 
+[T9 – Steuerung mit Gamepad]({{ '/tutorials/gamepad/gamepad.html' | relative_url }})

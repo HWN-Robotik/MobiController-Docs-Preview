@@ -1,12 +1,11 @@
 ---
 layout: default
-title: SLAM mit virtuellem Mobi
-parent: SLAM
-grand_parent: Tutorials
-nav_order: 2
+title: T11 – SLAM mit virtuellem Mobi
+parent: Tutorials
+nav_order: 11
 ---
 
-# SLAM mit virtuellem Mobi
+# T11 – SLAM mit virtuellem Mobi
 
 ## Simulation vorbereiten
 
@@ -122,7 +121,7 @@ Fahre langsam an den Hindernissen entlang und kehre zum Startbereich zurück. Be
 
 **Übung** Vergleiche die Karte vor und nach der Rückkehr zum Startbereich. Erkläre mögliche Unterschiede.
 
+
 ## Nächster Schritt
 
-[Karten speichern und laden]({{ '/tutorials/slam/karten.html' | relative_url }})
-
+[T12 – Karten speichern und laden]({{ '/tutorials/slam/karten.html' | relative_url }})

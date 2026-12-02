@@ -1,10 +1,13 @@
 ---
 layout: default
 title: LiDAR
-parent: Tutorials
-has_children: true
-nav_order: 7
+nav_exclude: true
 ---
+
 # LiDAR
 
-In diesem Bereich wird die Verwendung des LiDARs erläutert.
+[LiDAR einrichten]({{ '/tutorials/lidar/lidar_package.html' | relative_url }})
+
+[Offline-LiDAR-SLAM mit MATLAB]({{ '/tutorials/lidar/offline_lidar_slam_matlab.html' | relative_url }})
+
+[Online-LiDAR-SLAM mit MATLAB]({{ '/tutorials/lidar/online_lidar_slam_matlab.html' | relative_url }})

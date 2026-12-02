@@ -1,10 +1,11 @@
 ---
 layout: default
-title: Funktionstest am realen Mobi
+title: T4 – Funktionstest am realen Mobi
 parent: Tutorials
 nav_order: 4
 ---
-# Funktionstest am realen Mobi
+
+# T4 – Funktionstest am realen Mobi
 
 Prüfe die wichtigsten ROS2-Funktionen von `mobi-sigma` ohne Fahrbewegung. Die Befehle gelten für den Entwicklungs-PC `roblab01` und den Roboter `mobi-sigma`.
 
@@ -108,6 +109,7 @@ ros2 topic echo /encoders --once
 
 Bei einem Fehler den ausgeführten Befehl und die Terminalausgabe dokumentieren. Ein fehlendes Topic kann auch bedeuten, dass der zugehörige Treiber nicht gestartet ist.
 
+
 ## Nächster Schritt
 
-[Erster Test mit Teleop Keyboard]({{ '/setup/teleop_test.html' | relative_url }})
+[T5 – Tastatursteuerung mit Teleop]({{ '/tutorials/teleop_keyboard.html' | relative_url }})

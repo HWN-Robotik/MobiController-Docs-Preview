@@ -1,12 +1,11 @@
 ---
 layout: default
-title: Karten speichern und laden
-parent: SLAM
-grand_parent: Tutorials
-nav_order: 3
+title: T12 – Karten speichern und laden
+parent: Tutorials
+nav_order: 12
 ---
 
-# Karten speichern und laden
+# T12 – Karten speichern und laden
 
 ## Karte speichern
 
@@ -41,7 +40,7 @@ In RViz2 Fixed Frame `map` und Map-Display `/map` wählen. Bei Bedarf Durability
 
 Für die Fortsetzung einer SLAM-Sitzung wird zusätzlich der serialisierte Pose-Graph benötigt. Eine Bildkarte allein reicht hierfür nicht.
 
+
 ## Nächster Schritt
 
-[SLAM mit realem Mobi]({{ '/tutorials/slam/real.html' | relative_url }})
-
+[T13 – SLAM mit realem Mobi]({{ '/tutorials/slam/real.html' | relative_url }})

@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Online-LiDAR-SLAM (MATLAB)
-grand_parent: Tutorials
-parent: LiDAR
+title: T15 – Online-LiDAR-SLAM mit MATLAB
+parent: Tutorials
+nav_order: 15
 ---
 
-# Online-LiDAR-SLAM (MATLAB)
+# T15 – Online-LiDAR-SLAM mit MATLAB
 {: .no_toc }
 
 ## Inhalt
@@ -52,5 +52,9 @@ ros2 launch rplidar_ros rplidar.launch.py
 Seitens Matlab muss das [Matlab Script](https://github.com/Flo2410/MobiController-Docs/blob/main/assets/code/matlab/lidar_online.m){:target="_blank" rel="noopener noreferrer"} heruntergeladen und ausgeführt werden.
 Nun erscheinen zwei Fenster. Die `Figure 1` zeigt den online Slam. Die `Waitbar` mit dem Titel `Running SLAM` erlaubt es, mit dem Drücken des `Cancel` Knopfs, das Programm zu beenden.
 
-![Figure 1 - online SLAM]({{site.url}}/assets/imgs/lidar/matlab_slam_figure.png "Figure 1")
-![Waitbar - Running SLAM]({{site.url}}/assets/imgs/lidar/matlab_cancel_running_slam.png "Waitbar")
+![Figure 1 - online SLAM]({{ '/assets/imgs/lidar/matlab_slam_figure.png' | relative_url }} "Figure 1")
+![Waitbar - Running SLAM]({{ '/assets/imgs/lidar/matlab_cancel_running_slam.png' | relative_url }} "Waitbar")
+
+## Nächster Schritt
+
+[Tutorials]({{ '/tutorials/tutorials.html' | relative_url }})
