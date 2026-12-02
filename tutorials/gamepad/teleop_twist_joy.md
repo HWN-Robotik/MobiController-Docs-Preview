@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Twist aus Joy Topic
-grand_parent: Tutorials & Übungen
+grand_parent: Tutorials
 parent: Gamepad
 nav_order: 3
 ---

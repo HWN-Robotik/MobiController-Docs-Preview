@@ -1,10 +1,10 @@
 ---
 layout: default
-title: Labor-Infrastruktur
-nav_order: 6
+title: Infrastruktur
+nav_order: 7
 has_children: true
 ---
 
-# Labor-Infrastruktur
+# Infrastruktur
 
 Netzwerk, Pozyx und Deckenkamera im Robotiklabor.

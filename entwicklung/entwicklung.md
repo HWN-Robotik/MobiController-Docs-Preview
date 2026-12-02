@@ -1,10 +1,10 @@
 ---
 layout: default
-title: Entwicklung & Wartung
+title: Entwicklung
 nav_order: 8
 has_children: true
 ---
 
-# Entwicklung & Wartung
+# Entwicklung
 
 Weiterentwicklung, Firmware, Tests und Wartung des Mobi-Systems.

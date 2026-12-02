@@ -3,7 +3,7 @@ layout: default
 title: Firmware aktualisieren
 
 parent: Firmware
-grand_parent: Entwicklung & Wartung
+grand_parent: Entwicklung
 nav_order: 2
 ---
 

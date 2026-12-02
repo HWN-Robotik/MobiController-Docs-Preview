@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Gamepad-Node
-grand_parent: Tutorials & Übungen
+grand_parent: Tutorials
 parent: Gamepad
 nav_order: 2
 ---

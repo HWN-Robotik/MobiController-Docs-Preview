@@ -2,7 +2,7 @@
 title: Pozyx
 layout: home
 nav_order: 2
-parent: Labor-Infrastruktur
+parent: Infrastruktur
 ---
 
 # Pozyx

@@ -33,4 +33,4 @@ Das Paket `mobi_sim_ultrasonic` enthält das Robotermodell, Gazebo-Startdateien,
 
 ## Nächster Schritt
 
-[Tutorials & Übungen]({{ '/tutorials/tutorials.html' | relative_url }})
+[Tutorials]({{ '/tutorials/tutorials.html' | relative_url }})

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: LiDAR
-parent: Tutorials & Übungen
+parent: Tutorials
 has_children: true
 nav_order: 7
 ---

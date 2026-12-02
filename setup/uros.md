@@ -3,7 +3,7 @@ layout: default
 title: uROS Template
 has_children: false
 parent: Firmware
-grand_parent: Entwicklung & Wartung
+grand_parent: Entwicklung
 nav_order: 3
 ---
 # Aufgabenstellung: Status-LED mit ROS 2 steuern

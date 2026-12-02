@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Tastatursteuerung mit Teleop
-parent: Tutorials & Übungen
+parent: Tutorials
 nav_order: 5
 has_children: false
 ---

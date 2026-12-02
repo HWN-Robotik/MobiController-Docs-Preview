@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Mobi-Images (ältere Anleitungen)
-parent: Ältere Versionen (Archiv)
+parent: Archiv
 nav_order: 3
 has_children: true
 ---

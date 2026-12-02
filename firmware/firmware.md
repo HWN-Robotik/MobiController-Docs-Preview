@@ -2,7 +2,7 @@
 layout: default
 title: Firmware
 has_children: true
-parent: Entwicklung & Wartung
+parent: Entwicklung
 nav_order: 1
 ---
 

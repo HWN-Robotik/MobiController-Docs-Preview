@@ -2,7 +2,7 @@
 layout: default
 title: WSL2
 parent: Entwicklungsumgebung (alt)
-grand_parent: Ältere Versionen (Archiv)
+grand_parent: Archiv
 ---
 
 > **Archiv / ältere Version:** Diese Anleitung beschreibt einen früheren Projektstand und ist nicht die aktuelle Standardkonfiguration (Entwicklungs-PC: Ubuntu 24.04 nativ, ROS2 Jazzy).

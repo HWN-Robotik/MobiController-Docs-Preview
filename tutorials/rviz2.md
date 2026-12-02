@@ -1,7 +1,7 @@
 ---
 layout: default
 title: RViz2 – ROS2-Daten visualisieren
-parent: Tutorials & Übungen
+parent: Tutorials
 nav_order: 2
 ---
 # RViz2 – ROS2-Daten visualisieren

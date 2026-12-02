@@ -9,4 +9,4 @@ has_children: true
 
 Technische Dokumentation des realen Mobi mit Hardware und ROS2-Schnittstellen.
 
-Die Unterseiten enthalten die Hardwarekomponenten und ROS2-Schnittstellen. Die Inbetriebnahme ist unter [Erste Schritte]({{ '/setup/setup.html' | relative_url }}) beschrieben. Firmware-Entwicklung und Updates stehen unter [Entwicklung & Wartung]({{ '/entwicklung/entwicklung.html' | relative_url }}).
+Die Unterseiten enthalten die Hardwarekomponenten und ROS2-Schnittstellen. Die Inbetriebnahme ist unter [Erste Schritte]({{ '/setup/setup.html' | relative_url }}) beschrieben. Firmware-Entwicklung und Updates stehen unter [Entwicklung]({{ '/entwicklung/entwicklung.html' | relative_url }}).

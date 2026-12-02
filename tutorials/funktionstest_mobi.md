@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Funktionstest am realen Mobi
-parent: Tutorials & Übungen
+parent: Tutorials
 nav_order: 4
 ---
 # Funktionstest am realen Mobi

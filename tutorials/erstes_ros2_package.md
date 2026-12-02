@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Erstes ROS2-Package erstellen
-parent: Tutorials & Übungen
+parent: Tutorials
 nav_order: 1
 ---
 # Erstes ROS2-Package erstellen

@@ -1,10 +1,10 @@
 ---
 layout: default
-title: Tutorials & Übungen
-nav_order: 7
+title: Tutorials
+nav_order: 6
 has_children: true
 ---
 
-# Tutorials & Übungen
+# Tutorials
 
 Praktische Übungen für die Arbeit mit Mobi.

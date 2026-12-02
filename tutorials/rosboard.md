@@ -1,7 +1,7 @@
 ---
 layout: default
 title: ROSboard – ROS2-Daten im Browser
-parent: Tutorials & Übungen
+parent: Tutorials
 nav_order: 3
 ---
 # ROSboard – ROS2-Daten im Browser

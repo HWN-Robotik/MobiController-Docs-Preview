@@ -2,7 +2,7 @@
 layout: default
 has_children: false
 title: ROS2 Humble – Installation (alt)
-parent: Ältere Versionen (Archiv)
+parent: Archiv
 nav_order: 2
 ---
 

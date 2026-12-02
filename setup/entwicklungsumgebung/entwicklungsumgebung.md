@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Entwicklungsumgebung (alt)
-parent: Ältere Versionen (Archiv)
+parent: Archiv
 nav_order: 1
 has_children: true
 ---

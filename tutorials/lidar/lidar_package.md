@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Slamtec LiDAR A2M8
-grand_parent: Tutorials & Übungen
+grand_parent: Tutorials
 parent: LiDAR
 ---
 

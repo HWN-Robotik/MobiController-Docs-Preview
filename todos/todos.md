@@ -3,7 +3,7 @@ layout: default
 title: Offene Aufgaben (Bestand)
 nav_order: 2
 has_children: false
-parent: Entwicklung & Wartung
+parent: Entwicklung
 ---
 
 # TODOs
