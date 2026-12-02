@@ -2,7 +2,7 @@
 layout: default
 title: Lokalisierung und Navigation
 parent: SLAM & Navigation
-nav_order: 3
+nav_order: 6
 ---
 
 # Lokalisierung und Navigation
@@ -17,7 +17,7 @@ Voraussetzung ist die abgeschlossene [Nav2-Installation]({{ '/ros2/nav2.html' | 
 
 Nav2 ergänzt Pfadplanung, Hindernisvermeidung und Fahrregelung. Voraussetzungen sind eine konsistente TF-Kette, Odometrie, Sensordaten, Roboterabmessungen und eine geprüfte Schnittstelle für Fahrbefehle.
 
-**Noch zu prüfen** Eine Mobi-spezifische Nav2-Konfiguration ist nicht Bestandteil der vorliegenden Simulation. Daher wird hier noch kein autonomer Fahrstart angegeben.
+**Noch zu prüfen** Eine Mobi-spezifische Nav2-Konfiguration ist nicht Bestandteil der vorliegenden Simulation. Die Konfiguration wird in [T16 – Autonome Navigation mit Nav2]({{ '/tutorials/nav2.html' | relative_url }}) als Entwicklungsaufgabe erarbeitet.
 
 <a href="https://docs.nav2.org/" target="_blank" rel="noopener noreferrer">Nav2 – offizielle Dokumentation</a>
 

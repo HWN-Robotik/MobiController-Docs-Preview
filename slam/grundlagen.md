@@ -27,3 +27,7 @@ SLAM Toolbox erzeugt `map → odom`. Die Roboteranbindung muss `odom → base_li
 ## Installation
 
 [SLAM Toolbox installieren]({{ '/ros2/slam_toolbox.html' | relative_url }}) und [Nav2 installieren]({{ '/ros2/nav2.html' | relative_url }}) (für Kartenspeicherung).
+
+## Nächster Schritt
+
+[Koordinatensysteme und TF]({{ '/slam/tf.html' | relative_url }})

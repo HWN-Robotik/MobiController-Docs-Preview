@@ -76,3 +76,6 @@ ros2 topic echo /scan --once --field header.frame_id
 
 Die Transformation von `base_link` zum ausgegebenen Sensor-Frame ebenfalls mit `tf2_echo` prüfen. Bei abweichenden Frame-Namen die Befehle anpassen. `map → odom` wird erst nach dem Start von SLAM Toolbox erwartet. In der Simulation müssen die beteiligten Nodes dieselbe Simulationszeit verwenden.
 
+## Nächster Schritt
+
+[Antriebskinematik]({{ '/slam/antriebskinematik.html' | relative_url }})
