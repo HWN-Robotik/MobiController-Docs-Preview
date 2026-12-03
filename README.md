@@ -2,7 +2,7 @@
 
 Dies ist das Repository für die Dokumentation des Mobis.
 
-Die Dokumentation ist [hier](https://hwn-robotik.github.io/MobiController-Docs/) verfügbar.
+Die Dokumentation ist [hier](https://hwn-robotik.github.io/MobiController-Docs-Preview/) verfügbar.
 
 ## Entwickeln
 
